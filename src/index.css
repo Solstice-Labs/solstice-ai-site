@@ -241,7 +241,7 @@ main {
 }
 
 .hero {
-  min-height: calc(100svh - var(--nav-h));
+  min-height: 100vh;
   display: grid;
   align-items: center;
   padding: 56px 0 72px;
@@ -1164,6 +1164,44 @@ input[type="range"] {
   gap: 4px;
   color: var(--ink-3);
   font-size: 14px;
+}
+
+.chapter-rows {
+  margin-top: 48px;
+}
+
+.chapter-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--line-soft);
+  font-family: var(--serif);
+  font-size: clamp(28px, 3.4vw, 44px);
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+
+.chapter-quiet {
+  display: inline-block;
+  margin-top: 28px;
+  color: var(--ink-3);
+  font-size: 15px;
+}
+
+.chapter-pair {
+  display: grid;
+  gap: 72px;
+}
+
+.chapter-link h2 {
+  margin: 0;
+}
+
+.chapter-link-end {
+  display: block;
+  text-align: right;
 }
 
 .jigsaw-finale {
