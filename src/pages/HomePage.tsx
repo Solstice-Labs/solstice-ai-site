@@ -282,7 +282,7 @@ export function HomePage() {
                         <i
                           style={{
                             width: `${theirs}%`,
-                            background: "linear-gradient(90deg, #767166, #B4AFA3)",
+                            background: "linear-gradient(90deg, #55565c, #A1A2A8)",
                           }}
                         />
                       </div>

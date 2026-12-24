@@ -1,22 +1,22 @@
 :root {
-  --t50: #f5f4f0;
-  --t100: #e5e2db;
-  --t200: #cfcbc1;
-  --t300: #b4afa3;
-  --t400: #959084;
-  --t500: #767166;
-  --t600: #58544b;
-  --t700: #3a3731;
-  --t900: #1a1916;
-  --raised: #2a2824;
-  --panel: #3a3731;
-  --canvas: #1a1916;
-  --ink: #f5f4f0;
-  --ink-2: #cfcbc1;
-  --ink-3: #b4afa3;
-  --line: #767166;
-  --line-soft: rgba(245, 244, 240, 0.18);
-  --specular: rgba(245, 244, 240, 0.22);
+  --t50: #f5f5f7;
+  --t100: #e2e2e6;
+  --t200: #c5c6cc;
+  --t300: #a1a2a8;
+  --t400: #7c7d84;
+  --t500: #55565c;
+  --t600: #3a3b40;
+  --t700: #25262b;
+  --t900: #0c0c0e;
+  --raised: #16171a;
+  --panel: #25262b;
+  --canvas: #0c0c0e;
+  --ink: #f5f5f7;
+  --ink-2: #c5c6cc;
+  --ink-3: #a1a2a8;
+  --line: #55565c;
+  --line-soft: rgba(245, 245, 247, 0.14);
+  --specular: rgba(245, 245, 247, 0.24);
   --serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
   --classical: "Cinzel", "Times New Roman", serif;
   --sans: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
@@ -115,15 +115,15 @@ button {
 
 .vignette {
   z-index: 1;
-  background: radial-gradient(120% 90% at 50% 0%, transparent 42%, rgba(26, 25, 22, 0.55) 100%);
+  background: radial-gradient(120% 90% at 50% 0%, transparent 42%, rgba(12, 12, 14, 0.55) 100%);
 }
 
 .wash {
   z-index: 0;
   background:
-    radial-gradient(920px 540px at 16% -6%, rgba(245, 244, 240, 0.14), transparent 64%),
-    radial-gradient(740px 460px at 90% 10%, rgba(229, 226, 219, 0.1), transparent 60%),
-    radial-gradient(1040px 580px at 48% 112%, rgba(207, 203, 193, 0.08), transparent 62%);
+    radial-gradient(920px 540px at 16% -6%, rgba(245, 245, 247, 0.14), transparent 64%),
+    radial-gradient(740px 460px at 90% 10%, rgba(226, 226, 230, 0.1), transparent 60%),
+    radial-gradient(1040px 580px at 48% 112%, rgba(197, 198, 204, 0.08), transparent 62%);
 }
 
 .site-header {
@@ -133,8 +133,8 @@ button {
   height: var(--nav-h);
   display: flex;
   align-items: center;
-  background: #1a1916;
-  border-bottom: 1px solid rgba(245, 244, 240, 0.16);
+  background: #0c0c0e;
+  border-bottom: 1px solid rgba(245, 245, 247, 0.16);
 }
 
 .nav {
@@ -338,19 +338,19 @@ main {
 
 .celestial-corona-outer {
   inset: 4%;
-  background: radial-gradient(circle, rgba(245, 244, 240, 0.16) 0%, rgba(229, 226, 219, 0.08) 34%, transparent 68%);
+  background: radial-gradient(circle, rgba(245, 245, 247, 0.16) 0%, rgba(226, 226, 230, 0.08) 34%, transparent 68%);
   animation: corona-breathe 9.5s ease-in-out infinite;
 }
 
 .celestial-corona-mid {
   inset: 16%;
-  background: radial-gradient(circle, rgba(245, 244, 240, 0.2) 0%, rgba(207, 203, 193, 0.1) 42%, transparent 70%);
+  background: radial-gradient(circle, rgba(245, 245, 247, 0.2) 0%, rgba(197, 198, 204, 0.1) 42%, transparent 70%);
   animation: corona-breathe 7.4s ease-in-out infinite reverse;
 }
 
 .celestial-corona-core {
   inset: 28%;
-  background: radial-gradient(circle at 46% 42%, rgba(245, 244, 240, 0.34), rgba(229, 226, 219, 0.12) 46%, transparent 72%);
+  background: radial-gradient(circle at 46% 42%, rgba(245, 245, 247, 0.34), rgba(226, 226, 230, 0.12) 46%, transparent 72%);
   animation: corona-breathe 6.2s ease-in-out infinite;
 }
 
@@ -358,18 +358,18 @@ main {
   inset: 34%;
   border-radius: 50%;
   background:
-    radial-gradient(circle at 38% 34%, rgba(245, 244, 240, 0.2), transparent 42%),
-    radial-gradient(circle at 50% 50%, #2a2824 0%, #1a1916 72%);
+    radial-gradient(circle at 38% 34%, rgba(245, 245, 247, 0.2), transparent 42%),
+    radial-gradient(circle at 50% 50%, #16171a 0%, #0c0c0e 72%);
   box-shadow:
-    inset 0 0 40px rgba(245, 244, 240, 0.08),
-    0 0 80px rgba(245, 244, 240, 0.12);
+    inset 0 0 40px rgba(245, 245, 247, 0.08),
+    0 0 80px rgba(245, 245, 247, 0.12);
 }
 
 .celestial-totality {
   position: absolute;
   inset: 36%;
   border-radius: 50%;
-  box-shadow: 0 0 0 1px rgba(245, 244, 240, 0.28), 0 0 48px rgba(245, 244, 240, 0.18);
+  box-shadow: 0 0 0 1px rgba(245, 245, 247, 0.28), 0 0 48px rgba(245, 245, 247, 0.14);
 }
 
 .celestial-eclipse {
@@ -410,9 +410,9 @@ main {
   background: conic-gradient(
     from 210deg,
     transparent 0 62%,
-    rgba(245, 244, 240, 0.08) 70%,
-    rgba(245, 244, 240, 0.72) 78%,
-    rgba(229, 226, 219, 0.28) 84%,
+    rgba(245, 245, 247, 0.08) 70%,
+    rgba(245, 245, 247, 0.72) 78%,
+    rgba(226, 226, 230, 0.28) 84%,
     transparent 92%
   );
   mask: radial-gradient(circle, transparent 62%, #000 64%, #000 70%, transparent 73%);
@@ -428,7 +428,7 @@ main {
 .celestial-orbits circle,
 .celestial-orbits ellipse {
   fill: none;
-  stroke: rgba(245, 244, 240, 0.16);
+  stroke: rgba(245, 245, 247, 0.16);
   stroke-width: 0.8;
 }
 
@@ -437,7 +437,7 @@ main {
 }
 
 .celestial-rays line {
-  stroke: rgba(245, 244, 240, 0.22);
+  stroke: rgba(245, 245, 247, 0.24);
   stroke-width: 0.7;
   stroke-linecap: round;
 }
@@ -448,21 +448,21 @@ main {
 
 .celestial-band .celestial-disc {
   background:
-    radial-gradient(circle at 38% 34%, rgba(245, 244, 240, 0.55), transparent 42%),
-    radial-gradient(circle at 50% 50%, #cfcbc1 0%, #b4afa3 74%);
-  box-shadow: inset 0 0 30px rgba(26, 25, 22, 0.12);
+    radial-gradient(circle at 38% 34%, rgba(245, 245, 247, 0.55), transparent 42%),
+    radial-gradient(circle at 50% 50%, #c5c6cc 0%, #a1a2a8 74%);
+  box-shadow: inset 0 0 30px rgba(12, 12, 14, 0.12);
 }
 
 .celestial-band .celestial-orbits circle,
 .celestial-band .celestial-orbits ellipse,
 .celestial-band .celestial-rays line {
-  stroke: rgba(26, 25, 22, 0.22);
+  stroke: rgba(12, 12, 14, 0.22);
 }
 
 .celestial-band .celestial-corona-outer,
 .celestial-band .celestial-corona-mid,
 .celestial-band .celestial-corona-core {
-  background: radial-gradient(circle, rgba(26, 25, 22, 0.08), transparent 68%);
+  background: radial-gradient(circle, rgba(12, 12, 14, 0.08), transparent 68%);
 }
 
 .hero .wrap,
@@ -662,7 +662,7 @@ h3 {
 
 .btn-ghost:hover {
   border-color: var(--t200);
-  background: rgba(245, 244, 240, 0.04);
+  background: rgba(245, 245, 247, 0.04);
 }
 
 .split {
@@ -717,7 +717,7 @@ h3 {
 }
 
 .panel {
-  background: linear-gradient(180deg, rgba(245, 244, 240, 0.05), transparent 28%), var(--raised);
+  background: linear-gradient(180deg, rgba(245, 245, 247, 0.05), transparent 28%), var(--raised);
   border: 1px solid var(--line);
   border-top-color: var(--specular);
   border-radius: 18px;
@@ -772,7 +772,7 @@ h3 {
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(420px 220px at var(--sx) var(--sy), rgba(245, 244, 240, 0.12), transparent 55%);
+  background: radial-gradient(420px 220px at var(--sx) var(--sy), rgba(245, 245, 247, 0.12), transparent 55%);
   opacity: 0;
   transition: opacity 0.3s var(--ease);
   pointer-events: none;
@@ -1001,7 +1001,7 @@ th {
 }
 
 .console {
-  background: #141310;
+  background: #0c0c0e;
   border: 1px solid var(--line);
   border-radius: 16px;
   overflow: hidden;
@@ -1168,7 +1168,7 @@ input[type="range"] {
   position: relative;
   z-index: 3;
   height: 300vh;
-  background: #1a1916;
+  background: #0c0c0e;
 }
 
 .jigsaw-sticky {
@@ -1218,7 +1218,7 @@ input[type="range"] {
     flex-direction: column;
     position: fixed;
     inset: var(--nav-h) 0 0 0;
-    background: #1a1916;
+    background: #0c0c0e;
     z-index: 99;
     padding: 28px 24px 40px;
     overflow: auto;

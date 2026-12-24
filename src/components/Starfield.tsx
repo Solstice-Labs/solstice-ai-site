@@ -24,8 +24,8 @@ type Mote = {
   alpha: number;
 };
 
-const FAR = ["#e5e2db", "#cfcbc1"] as const;
-const MID = "#f5f4f0";
+const FAR = ["#e2e2e6", "#c5c6cc"] as const;
+const MID = "#f5f5f7";
 
 function rand(min: number, max: number) {
   return min + Math.random() * (max - min);
@@ -141,8 +141,8 @@ export function Starfield() {
     const drawStar = (star: Star, x: number, y: number, alpha: number) => {
       if (star.glow) {
         const bloom = ctx.createRadialGradient(x, y, 0, x, y, star.r * 5.2);
-        bloom.addColorStop(0, `rgba(245, 244, 240, ${alpha * 0.28})`);
-        bloom.addColorStop(1, "rgba(245, 244, 240, 0)");
+        bloom.addColorStop(0, `rgba(245, 245, 247, ${alpha * 0.28})`);
+        bloom.addColorStop(1, "rgba(245, 245, 247, 0)");
         ctx.fillStyle = bloom;
         ctx.beginPath();
         ctx.arc(x, y, star.r * 5.2, 0, Math.PI * 2);
@@ -155,7 +155,7 @@ export function Starfield() {
       ctx.fill();
       if (star.glint) {
         ctx.globalAlpha = alpha * 0.42;
-        ctx.strokeStyle = "#f5f4f0";
+        ctx.strokeStyle = "#f5f5f7";
         ctx.lineWidth = 0.6;
         const arm = star.r * 4.4;
         ctx.beginPath();
@@ -211,7 +211,7 @@ export function Starfield() {
           if (mote.y > height + 4) mote.y = -4;
         }
         ctx.globalAlpha = mote.alpha;
-        ctx.fillStyle = "#e5e2db";
+        ctx.fillStyle = "#e2e2e6";
         ctx.beginPath();
         ctx.arc(mote.x, mote.y, mote.r, 0, Math.PI * 2);
         ctx.fill();

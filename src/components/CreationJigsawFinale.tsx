@@ -84,7 +84,7 @@ function bakeDither(image: HTMLImageElement) {
   ctx.drawImage(image, 0, 0);
   const data = ctx.getImageData(0, 0, canvas.width, canvas.height);
   const cell = 3;
-  ctx.fillStyle = "#1A1916";
+  ctx.fillStyle = "#0C0C0E";
   ctx.fillRect(0, 0, canvas.width, canvas.height);
   for (let y = 0; y < canvas.height; y += cell) {
     for (let x = 0; x < canvas.width; x += cell) {
@@ -92,7 +92,7 @@ function bakeDither(image: HTMLImageElement) {
       const lum = (0.2126 * data.data[i] + 0.7152 * data.data[i + 1] + 0.0722 * data.data[i + 2]) / 255;
       const threshold = (BAYER[(y / cell) & 7][(x / cell) & 7] + 0.5) / 64;
       if (lum > threshold * 0.86) {
-        ctx.fillStyle = lum > 0.62 ? "#F5F4F0" : "#B4AFA3";
+        ctx.fillStyle = lum > 0.62 ? "#F5F5F7" : "#A1A2A8";
         ctx.fillRect(x, y, cell - 0.6, cell - 0.6);
       }
     }
@@ -141,7 +141,7 @@ export function CreationJigsawFinale() {
       }
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, width, height);
-      ctx.fillStyle = "#1A1916";
+      ctx.fillStyle = "#0C0C0E";
       ctx.fillRect(0, 0, width, height);
 
       const progress = progressNow();
@@ -220,8 +220,8 @@ export function CreationJigsawFinale() {
           const pulse = 0.45 + 0.55 * Math.sin(performance.now() / 280);
           ctx.save();
           ctx.globalAlpha = pulse * (handT - 0.72) / 0.28;
-          ctx.strokeStyle = "#F5F4F0";
-          ctx.shadowColor = "rgba(245,244,240,0.8)";
+          ctx.strokeStyle = "#F5F5F7";
+          ctx.shadowColor = "rgba(245,245,247,0.8)";
           ctx.shadowBlur = 12;
           ctx.beginPath();
           ctx.moveTo(gapX - 16, gapY + 4);
@@ -288,8 +288,8 @@ export function CreationJigsawFinale() {
           frameY + frameH / 2,
           Math.max(frameW, frameH) * 0.62,
         );
-        fade.addColorStop(0, "rgba(26,25,22,0)");
-        fade.addColorStop(1, "rgba(26,25,22,0.92)");
+        fade.addColorStop(0, "rgba(12,12,14,0)");
+        fade.addColorStop(1, "rgba(12,12,14,0.92)");
         ctx.fillStyle = fade;
         ctx.fillRect(frameX, frameY, frameW, frameH);
         ctx.restore();

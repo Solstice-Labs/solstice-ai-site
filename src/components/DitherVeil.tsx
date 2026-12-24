@@ -1,8 +1,8 @@
 import { useEffect, useRef } from "react";
 import type { CSSProperties } from "react";
 
-const INK = "#F5F4F0";
-const MID = "#B4AFA3";
+const INK = "#F5F5F7";
+const MID = "#A1A2A8";
 const BAYER = [
   [0, 32, 8, 40, 2, 34, 10, 42],
   [48, 16, 56, 24, 50, 18, 58, 26],
@@ -150,15 +150,15 @@ export function DitherVeil({
       const pulse = 0.55 + 0.45 * Math.sin(now / 420);
       ctx.save();
       ctx.globalAlpha = strength * pulse;
-      ctx.strokeStyle = "#F5F4F0";
+      ctx.strokeStyle = "#F5F5F7";
       ctx.lineWidth = 1.15;
-      ctx.shadowColor = "rgba(245, 244, 240, 0.85)";
+      ctx.shadowColor = "rgba(245, 245, 247, 0.85)";
       ctx.shadowBlur = 10;
       ctx.beginPath();
       ctx.moveTo(x1, y1);
       ctx.quadraticCurveTo((x1 + x2) / 2, (y1 + y2) / 2 - 7, x2, y2);
       ctx.stroke();
-      ctx.fillStyle = "#F5F4F0";
+      ctx.fillStyle = "#F5F5F7";
       ctx.beginPath();
       ctx.arc((x1 + x2) / 2, (y1 + y2) / 2 - 3, 1.6, 0, Math.PI * 2);
       ctx.fill();
