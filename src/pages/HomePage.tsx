@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { CelestialSun } from "../components/CelestialSun";
 import { CountUp } from "../components/CountUp";
 import { Reveal } from "../components/Reveal";
 import { Spotlight } from "../components/Spotlight";
@@ -12,11 +13,16 @@ export function HomePage() {
   return (
     <>
       <section className="hero">
+        <CelestialSun />
         <div className="hero-glow" />
         <div className="wrap">
           <Reveal>
-            <h1>Efficient intelligence.</h1>
-            <p className="hero-sub">Built for the real world.</p>
+            <h1>
+              Ad Astra,
+              <br />
+              Always.
+            </h1>
+            <p className="hero-sub">Efficient intelligence. Built for the real world.</p>
             <p className="lede" style={{ marginTop: 22 }}>
               We audit frontier reasoning, compress it, and publish every layer: corpora, weights,
               runtime, and recipes.
@@ -413,6 +419,7 @@ export function HomePage() {
       </section>
 
       <section className="light-band">
+        <CelestialSun variant="band" />
         <div className="wrap">
           <Reveal>
             <h2>The sun is up.</h2>
