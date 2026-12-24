@@ -15,20 +15,31 @@ export function HomePage() {
   return (
     <>
       <section className="hero">
-        <CelestialSun />
         <div className="hero-glow" />
         <div className="wrap hero-grid has-veil">
-          <Reveal>
-            <h1>
-              Ad Astra,
-              <br />
-              Always.
-            </h1>
-            <p className="hero-sub">Efficient intelligence. Built for the real world.</p>
-            <p className="lede" style={{ marginTop: 22 }}>
-              We audit frontier reasoning, compress it, and publish every layer: corpora, weights,
-              runtime, and recipes.
-            </p>
+          <div className="hero-copy">
+            <Reveal>
+              <h1>
+                <span className="hero-line">Ad Astra,</span>
+                <span className="hero-line">Always.</span>
+              </h1>
+            </Reveal>
+            <Reveal delay={0.12}>
+              <p className="hero-sub">Efficient intelligence. Built for the real world.</p>
+              <p className="lede" style={{ marginTop: 22 }}>
+                We audit frontier reasoning, compress it, and publish every layer: corpora, weights,
+                runtime, and recipes.
+              </p>
+            </Reveal>
+          </div>
+          <Reveal delay={0.18} className="hero-veil-stage">
+            <DitherVeil
+              imageSrc={CREATION_HANDS_SRC}
+              alt="Michelangelo, The Creation of Adam, the reaching hands"
+              className="hero-veil"
+            />
+          </Reveal>
+          <Reveal delay={0.24}>
             <div className="row">
               <Magnetic>
                 <Link className="btn btn-primary" to="/models">
@@ -42,34 +53,27 @@ export function HomePage() {
               </Magnetic>
             </div>
           </Reveal>
-          <DitherVeil
-            imageSrc={CREATION_HANDS_SRC}
-            alt="Michelangelo, The Creation of Adam, the reaching hands"
-            className="hero-veil"
-          />
         </div>
       </section>
 
-      <section className="section interlude">
+      <section className="section eclipse-stage">
+        <CelestialSun variant="eclipse" />
         <div className="wrap">
           <Reveal>
-            <p className="classical epigraph">Solstitium</p>
             <h2>The light turns back.</h2>
-            <p className="lede" style={{ marginTop: 18 }}>
-              The hour the dark begins to yield.
-            </p>
+            <p className="latin-line">Solstitium. The hour the dark begins to yield.</p>
           </Reveal>
           <div className="epigraph-grid">
             <Reveal>
-              <p className="classical">Ignis</p>
+              <p className="latin-line">Ignis</p>
               <p>Fire carried down. What remains is the ratio.</p>
             </Reveal>
             <Reveal delay={0.06}>
-              <p className="classical">Ratio</p>
+              <p className="latin-line">Ratio</p>
               <p>Measure first. Then let the mind ascend.</p>
             </Reveal>
             <Reveal delay={0.12}>
-              <p className="classical">Ad astra</p>
+              <p className="latin-line">Per aspera ad astra</p>
               <p>Through the hard road, the stars.</p>
             </Reveal>
           </div>
