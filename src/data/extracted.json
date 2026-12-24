@@ -1,0 +1,1464 @@
+{
+  "TIERS": [
+    {
+      "tag": "L0, MORTAL",
+      "name": "Instant Execution",
+      "arch": "Thinking suppressed",
+      "work": "Conversational dialogue, zero-overhead classification and streaming tasks. The model simply answers."
+    },
+    {
+      "tag": "L1, HERMES",
+      "name": "Rapid Instinct",
+      "arch": "High-velocity verification",
+      "work": "Single-pass sanity checks, syntax validation, arithmetic confirmation. One breath of thought."
+    },
+    {
+      "tag": "L2, APOLLO",
+      "name": "Disciplined Deduction",
+      "arch": "Linear constraint trace",
+      "work": "Parameter mapping, rule following and structured deduction along a single clean axis."
+    },
+    {
+      "tag": "L3, ARTEMIS",
+      "name": "Boundary & Failure Audit",
+      "arch": "Edge vulnerability probe",
+      "work": "Null and empty states, numeric limits, concurrency collisions. Hunts the edges first."
+    },
+    {
+      "tag": "L4, ATHENA",
+      "name": "Strategic Architecture",
+      "arch": "Modular synthesis",
+      "work": "Multi-step refactoring, API interface design and trade-off optimization across modules."
+    },
+    {
+      "tag": "L5, PROMETHEUS",
+      "name": "Defensive Engineering",
+      "arch": "Second-order impact modeling",
+      "work": "Fault tolerance, graceful degradation and scaling-lifecycle resilience. Thinks about what breaks next."
+    },
+    {
+      "tag": "L6, SOLSTICE",
+      "name": "Deep Systemic Derivation",
+      "arch": "Multi-hypothesis synthesis",
+      "work": "Axiomatic proofs and competing-architecture stress tests. Our namesake tier — the turning point of thought."
+    },
+    {
+      "tag": "L7, HYPERION",
+      "name": "First-Principles Synthesis",
+      "arch": "Ground-up decomposition",
+      "work": "Comprehensive decomposition across every logical surface, rebuilt from the ground up."
+    },
+    {
+      "tag": "L8, EINSTEIN",
+      "name": "Theoretical Mastery",
+      "arch": "Unified invariant reduction",
+      "work": "Theoretical breakthroughs, advanced algorithmic reduction and formal derivations."
+    },
+    {
+      "tag": "L9, ORACLE",
+      "name": "Proof-Grade Authority",
+      "arch": "Formal verification",
+      "work": "Exhaustive formal proofs and zero-placeholder production implementations. Nothing left unverified."
+    },
+    {
+      "tag": "L10, PROTEUS",
+      "name": "Dynamic Adaptive",
+      "arch": "Default, fluid impedance matching",
+      "work": "Auto-calibrated depth for every input: a whisper on lookups, full runway on proofs. The native default."
+    },
+    {
+      "tag": "MODE, SWARM",
+      "name": "20-Perspective Swarm",
+      "arch": "Divergent conceptual synthesis",
+      "work": "Twenty independent perspectives cross-pollinate, then converge on the strongest synthesis."
+    },
+    {
+      "tag": "MODE, COUNCIL",
+      "name": "Adversarial Research Panel",
+      "arch": "Institutional consensus",
+      "work": "A formal verification critic panel scores candidates and audits the winner before emission."
+    }
+  ],
+  "MODELS": [
+    {
+      "id": "qnv",
+      "n": "Qwen3.8-27B Cold Fusion 735-882, NVFP4",
+      "d": "NEO-DAU calibration, MTP heads, Blackwell native",
+      "f": "Qwen",
+      "p": 26.9,
+      "t": [
+        "fp4"
+      ],
+      "fm": [
+        "NVFP4"
+      ],
+      "dl": 51400,
+      "dt": "51.4k",
+      "lk": 9,
+      "dt2": "2026-09-02",
+      "v": 1,
+      "dr": 1,
+      "b": "Maximum open throughput on Blackwell",
+      "h": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-NVFP4"
+    },
+    {
+      "id": "dsp",
+      "n": "DeepSeek-V4.1-Flash, Protium GGUF",
+      "d": "748B MoE, vision, DSpark drafts, 1M context",
+      "f": "DeepSeek",
+      "p": 748,
+      "t": [
+        "gguf"
+      ],
+      "fm": [
+        "GGUF"
+      ],
+      "dl": 20100,
+      "dt": "20.1k",
+      "lk": 12,
+      "dt2": "2026-09-12",
+      "v": 1,
+      "dr": 1,
+      "b": "Frontier reasoning at scale",
+      "h": "https://huggingface.co/Solstice-AI/DeepSeek-V4.1-Flash-UNCENSORED-Protium-GGUF"
+    },
+    {
+      "id": "glm4",
+      "n": "GLM-5.3-Flash, MLX oQ4e DFlash2",
+      "d": "321B, Apple Silicon, vision + video, DFlash2 draft",
+      "f": "GLM",
+      "p": 321.3,
+      "t": [
+        "mlx"
+      ],
+      "fm": [
+        "MLX"
+      ],
+      "dl": 13700,
+      "dt": "13.7k",
+      "lk": 9,
+      "dt2": "2026-09-07",
+      "v": 1,
+      "dr": 1,
+      "b": "Metal-native multimodal",
+      "h": "https://huggingface.co/Solstice-AI/GLM-5.3-Flash-UNCENSORED-mlx-oQ4e-DFlash2"
+    },
+    {
+      "id": "glm8",
+      "n": "GLM-5.3-Flash, MLX oQ8e DFlash2",
+      "d": "High-fidelity mixed precision, DFlash2 draft",
+      "f": "GLM",
+      "p": 90.8,
+      "t": [
+        "mlx"
+      ],
+      "fm": [
+        "MLX"
+      ],
+      "dl": 9296,
+      "dt": "9.3k",
+      "lk": 11,
+      "dt2": "2026-09-07",
+      "v": 1,
+      "dr": 1,
+      "b": "Reference-grade GLM on Mac",
+      "h": "https://huggingface.co/Solstice-AI/GLM-5.3-Flash-UNCENSORED-mlx-oQ8e-DFlash2"
+    },
+    {
+      "id": "glmn",
+      "n": "GLM-5.3-Flash, NVFP4 DFlash2",
+      "d": "W4A16, Blackwell / H100, vLLM + SGLang",
+      "f": "GLM",
+      "p": 165.5,
+      "t": [
+        "fp4"
+      ],
+      "fm": [
+        "NVFP4"
+      ],
+      "dl": 7572,
+      "dt": "7.6k",
+      "lk": 12,
+      "dt2": "2026-09-07",
+      "v": 1,
+      "dr": 1,
+      "b": "Server-side GLM serving",
+      "h": "https://huggingface.co/Solstice-AI/GLM-5.3-Flash-UNCENSORED-NVFP4-DFlash2"
+    },
+    {
+      "id": "qo8",
+      "n": "Qwen3.8-27B Cold Fusion, oQ8e 1M",
+      "d": "27.8B, eight-bit effective, native million-token window",
+      "f": "Qwen",
+      "p": 27.8,
+      "t": [
+        "mlx"
+      ],
+      "fm": [
+        "MLX"
+      ],
+      "dl": 7131,
+      "dt": "7.1k",
+      "lk": 29,
+      "dt2": "2026-09-02",
+      "v": 1,
+      "dr": 1,
+      "b": "Highest-fidelity local long context",
+      "h": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-oQ8e-1M"
+    },
+    {
+      "id": "qcf",
+      "n": "Qwen3.8-27B Cold Fusion, GGUF DSpark MTP",
+      "d": "UltraOptimised, NEO imatrix, IQ4 → Q8",
+      "f": "Qwen",
+      "p": 27.8,
+      "t": [
+        "gguf"
+      ],
+      "fm": [
+        "GGUF"
+      ],
+      "dl": 4429,
+      "dt": "4.4k",
+      "lk": 17,
+      "dt2": "2026-09-02",
+      "v": 1,
+      "dr": 1,
+      "b": "Everyday driver, laptop-class",
+      "h": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-GGUF-UltraOptimised-DSpark-MTP"
+    },
+    {
+      "id": "qo4",
+      "n": "Qwen3.8-27B Cold Fusion, oQ4e 1M",
+      "d": "YaRN million-token context, MTP, Metal-native",
+      "f": "Qwen",
+      "p": 27.8,
+      "t": [
+        "mlx"
+      ],
+      "fm": [
+        "MLX"
+      ],
+      "dl": 4100,
+      "dt": "4.1k",
+      "lk": 15,
+      "dt2": "2026-09-02",
+      "v": 1,
+      "dr": 1,
+      "b": "Million-token work on a Mac",
+      "h": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-oQ4e-1M"
+    },
+    {
+      "id": "ds17",
+      "n": "DeepSeek-V4.1-Flash 1017, MXFP4",
+      "d": "755B, fresh forge drop, Protium templates baked in",
+      "f": "DeepSeek",
+      "p": 755,
+      "t": [
+        "fp4",
+        "gguf"
+      ],
+      "fm": [
+        "MXFP4"
+      ],
+      "dl": 4079,
+      "dt": "4.1k",
+      "lk": 3,
+      "dt2": "2026-10-28",
+      "v": 1,
+      "dr": 1,
+      "b": "OCP MXFP4 universal serving",
+      "h": "https://huggingface.co/Solstice-AI/DeepSeek-V4.1-Flash-1017-UNCENSORED-MXFP4-ds4-Protium-1.0-UltraOptimised-GGUF"
+    },
+    {
+      "id": "qjb",
+      "n": "Qwen3.8-27B Jumbo Fusion IQ 747-900",
+      "d": "15 constructs, Brilliance 50X reasoning, IQ3_M → Q8",
+      "f": "Qwen",
+      "p": 27.8,
+      "t": [
+        "gguf"
+      ],
+      "fm": [
+        "GGUF"
+      ],
+      "dl": 2911,
+      "dt": "2.9k",
+      "lk": 2,
+      "dt2": "2026-10-20",
+      "v": 0,
+      "dr": 1,
+      "b": "Deep reasoning experiments",
+      "h": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-Jumbo-Fusion-IQ-747-900-Turbo-Brilliance-50X-Reasoning-Instruct-GGUF-UltraOptimised"
+    },
+    {
+      "id": "qvt",
+      "n": "Qwen3.8-27B TTURBO 709-L VariableThinking",
+      "d": "NM-DAU, adjustable reasoning depth, GGUF",
+      "f": "Qwen",
+      "p": 27.8,
+      "t": [
+        "gguf"
+      ],
+      "fm": [
+        "GGUF"
+      ],
+      "dl": 2584,
+      "dt": "2.6k",
+      "lk": 2,
+      "dt2": "2026-09-11",
+      "v": 1,
+      "dr": 1,
+      "b": "Steerable thinking budget",
+      "h": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TTURBO-Cold-Fusion-709-L-NM-DAU-UltraOptimised-VariableThinking-GGUF"
+    },
+    {
+      "id": "qtb",
+      "n": "Qwen3.8-27B Turbo Brilliance 50X",
+      "d": "NEO-DAU-MAX calibration, MTP drafts, mmproj",
+      "f": "Qwen",
+      "p": 27.8,
+      "t": [
+        "gguf"
+      ],
+      "fm": [
+        "GGUF"
+      ],
+      "dl": 2381,
+      "dt": "2.4k",
+      "lk": 1,
+      "dt2": "2026-10-14",
+      "v": 1,
+      "dr": 1,
+      "b": "Fast instruct with vision",
+      "h": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-Turbo-Brilliance-50X-Reasoning-Instruct-NEO-DAU-MAX-MTP-GGUF-UltraOptimised"
+    },
+    {
+      "id": "q6b",
+      "n": "Qwen3.8-27B Uncensored, MLX 6-bit",
+      "d": "Red-teaming research, Anvil / TurboQuant ready",
+      "f": "Qwen",
+      "p": 26.9,
+      "t": [
+        "mlx"
+      ],
+      "fm": [
+        "MLX"
+      ],
+      "dl": 2097,
+      "dt": "2.1k",
+      "lk": 2,
+      "dt2": "2026-08-19",
+      "v": 1,
+      "dr": 0,
+      "b": "High-fidelity safety research",
+      "h": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-Uncensored-mlx-6Bit"
+    },
+    {
+      "id": "qnc",
+      "n": "Qwen3.8-27B NEO-CODER, oQ4e 1M",
+      "d": "Code-specialised calibration, million-token repo context",
+      "f": "Qwen",
+      "p": 27.8,
+      "t": [
+        "mlx"
+      ],
+      "fm": [
+        "MLX"
+      ],
+      "dl": 1627,
+      "dt": "1.6k",
+      "lk": 6,
+      "dt2": "2026-09-08",
+      "v": 1,
+      "dr": 1,
+      "b": "Whole-repository coding on Mac",
+      "h": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-mlx-oQ4e-1M"
+    },
+    {
+      "id": "glmg",
+      "n": "GLM-5.3-Flash, GGUF",
+      "d": "Universal container, llama.cpp / Ollama",
+      "f": "GLM",
+      "p": 321.3,
+      "t": [
+        "gguf"
+      ],
+      "fm": [
+        "GGUF"
+      ],
+      "dl": 1131,
+      "dt": "1.1k",
+      "lk": 3,
+      "dt2": "2026-09-08",
+      "v": 1,
+      "dr": 0,
+      "b": "GLM anywhere",
+      "h": "https://huggingface.co/Solstice-AI/GLM-5.3-Flash-UNCENSORED-GGUF"
+    },
+    {
+      "id": "qwp",
+      "n": "Qwopus3.8-27B Flash, GGUF 1M",
+      "d": "Cross-architecture merge, million-token horizon",
+      "f": "Qwopus",
+      "p": 27.8,
+      "t": [
+        "gguf"
+      ],
+      "fm": [
+        "GGUF"
+      ],
+      "dl": 1041,
+      "dt": "1.0k",
+      "lk": 3,
+      "dt2": "2026-09-09",
+      "v": 1,
+      "dr": 1,
+      "b": "Merged reasoning generalist",
+      "h": "https://huggingface.co/Solstice-AI/Qwopus3.8-27B-Flash-GGUF-1M"
+    },
+    {
+      "id": "muse",
+      "n": "Muse-Spark-Open 816B-A42B, GGUF",
+      "d": "820B heavyweight, UD dynamic quants, curated Protium",
+      "f": "Muse",
+      "p": 820,
+      "t": [
+        "gguf"
+      ],
+      "fm": [
+        "GGUF"
+      ],
+      "dl": 672,
+      "dt": "672",
+      "lk": 2,
+      "dt2": "2026-10-15",
+      "v": 1,
+      "dr": 1,
+      "b": "Maximum open capability",
+      "h": "https://huggingface.co/Solstice-AI/Muse-Spark-Open-816B-A42B-GGUF-UltraOptimised-Curated-Protium"
+    },
+    {
+      "id": "dsb",
+      "n": "DeepSeek-V4.1-Flash, GGUF",
+      "d": "Base flagship ladder, Q4_K_M → Q8_0",
+      "f": "DeepSeek",
+      "p": 748,
+      "t": [
+        "gguf"
+      ],
+      "fm": [
+        "GGUF"
+      ],
+      "dl": 571,
+      "dt": "571",
+      "lk": 2,
+      "dt2": "2026-09-12",
+      "v": 1,
+      "dr": 0,
+      "b": "Unmodified flagship quants",
+      "h": "https://huggingface.co/Solstice-AI/DeepSeek-V4.1-Flash-GGUF"
+    },
+    {
+      "id": "carb",
+      "n": "Carbon-X, Unlocked Heretic",
+      "d": "14.8B genomics, variant-effect prediction, reproducible",
+      "f": "Science",
+      "p": 14.8,
+      "t": [
+        "science"
+      ],
+      "fm": [
+        "DNA"
+      ],
+      "dl": 165,
+      "dt": "165",
+      "lk": 4,
+      "dt2": "2026-11-02",
+      "v": 0,
+      "dr": 0,
+      "b": "Variant-effect prediction",
+      "h": "https://huggingface.co/Solstice-AI/Carbon-X-Unlocked-Heretic"
+    },
+    {
+      "id": "c2s",
+      "n": "C2S-Scale, Gemma-2 27B Q8_0",
+      "d": "Single-cell transcriptomics, Cell2Sentence",
+      "f": "Science",
+      "p": 27,
+      "t": [
+        "science",
+        "gguf"
+      ],
+      "fm": [
+        "BIO"
+      ],
+      "dl": 41,
+      "dt": "41",
+      "lk": 1,
+      "dt2": "2026-05-24",
+      "v": 0,
+      "dr": 0,
+      "b": "Expression-as-language research",
+      "h": "https://huggingface.co/Solstice-AI/C2S-Scale-Gemma-2-27B-Q8_0-GGUF"
+    },
+    {
+      "id": "prot",
+      "n": "Protium-1.0",
+      "d": "Objective-gated architecture, 14 universal chat templates",
+      "f": "Protocol",
+      "p": 0,
+      "t": [
+        "protocol"
+      ],
+      "fm": [
+        "¹H"
+      ],
+      "dl": 0,
+      "dt": "—",
+      "lk": 6,
+      "dt2": "2026-09-12",
+      "v": 0,
+      "dr": 0,
+      "b": "Reasoning control for any model",
+      "h": "https://huggingface.co/Solstice-AI/Protium-1.0"
+    }
+  ],
+  "BENCH": [
+    [
+      "SWE-bench Pro",
+      "Agentic coding",
+      61.7,
+      53.4
+    ],
+    [
+      "LiveCodeBench v6",
+      "Competitive coding",
+      90.3,
+      88.8
+    ],
+    [
+      "QwenSWEBench",
+      "Software engineering",
+      79,
+      63.8
+    ],
+    [
+      "OSWorld-Verified",
+      "Computer use",
+      84.3,
+      72.7
+    ],
+    [
+      "AndroidWorld",
+      "Mobile OS control",
+      81.9,
+      62
+    ],
+    [
+      "IFBench",
+      "Instruction following",
+      79.5,
+      62.5
+    ],
+    [
+      "CoWorkBench",
+      "Long-horizon work",
+      70.7,
+      68.2
+    ]
+  ],
+  "FAMS": [
+    [
+      "GLM-5.2",
+      15,
+      "#4d9fff",
+      "solid"
+    ],
+    [
+      "Claude Fable 5",
+      12,
+      "#b18cff",
+      "diag"
+    ],
+    [
+      "DeepSeek V4 Pro",
+      9,
+      "#9fe870",
+      "hatch"
+    ],
+    [
+      "GPT-5.6 Sol",
+      7,
+      "#ffb020",
+      "dense"
+    ],
+    [
+      "GPT-5.5 Codex",
+      7,
+      "#ff5c38",
+      "cross"
+    ],
+    [
+      "Kimi K3 / Opus 4.7",
+      6,
+      "#4dd8e8",
+      "dots"
+    ],
+    [
+      "Qwen 3.8-Max",
+      3,
+      "#c6cbd0",
+      "sparse"
+    ],
+    [
+      "Manusagents",
+      1,
+      "#98a1a8",
+      "wide"
+    ]
+  ],
+  "CKPT": [
+    [
+      "Qwen3.8 TURBO AWQ-1M",
+      19.8,
+      "awq"
+    ],
+    [
+      "Qwen3.8 TURBO NVFP4-1M",
+      18.8,
+      "nvfp4"
+    ],
+    [
+      "Qwen3.8 TURBO MXFP4-1M",
+      18,
+      "mxfp4"
+    ],
+    [
+      "Qwen3.8 TURBO oQ4e-1M",
+      17,
+      "mlx"
+    ],
+    [
+      "Qwen3.8 TURBO oQ8e-1M",
+      30,
+      "mlx"
+    ],
+    [
+      "Solace student 3.8B Q4",
+      2.4,
+      "gguf"
+    ],
+    [
+      "GLM-5.3 Flash oQ4e",
+      172,
+      "mlx"
+    ],
+    [
+      "DeepSeek V4.1 Flash Q4_K_M",
+      448,
+      "gguf"
+    ]
+  ],
+  "LOGS": [
+    {
+      "d": "2026-11-02",
+      "k": "release",
+      "t": "Carbon-X Unlocked, Heretic",
+      "b": "Genomics variant-effect model published with a fully reproducible decensoring recipe.",
+      "l": [
+        "14.8B parameters, baseline hashes archived before edit",
+        "Delta-isolated ablation, capability evals re-run",
+        "For computational biology and safety research"
+      ],
+      "h": "https://huggingface.co/Solstice-AI/Carbon-X-Unlocked-Heretic"
+    },
+    {
+      "d": "2026-10-28",
+      "k": "release",
+      "t": "DeepSeek-V4.1-Flash 1017, MXFP4",
+      "b": "Fresh forge drop with Protium-1.0 templates and system prompts baked into the container.",
+      "l": [
+        "OCP MXFP4 for vLLM and SGLang",
+        "Protium steering tags verified at render time",
+        "Companion GGUF ladder for llama.cpp parity"
+      ],
+      "h": "https://huggingface.co/Solstice-AI/DeepSeek-V4.1-Flash-1017-UNCENSORED-MXFP4-ds4-Protium-1.0-UltraOptimised-GGUF"
+    },
+    {
+      "d": "2026-10-20",
+      "k": "release",
+      "t": "Qwen3.8-27B Jumbo Fusion IQ",
+      "b": "Fifteen constructs merged with Turbo Brilliance 50X reasoning across the full IQ ladder.",
+      "l": [
+        "IQ3_M through Q8_0 rungs",
+        "NEO imatrix calibration by DavidAU",
+        "Reasoning-instruct dual mode"
+      ],
+      "h": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-Jumbo-Fusion-IQ-747-900-Turbo-Brilliance-50X-Reasoning-Instruct-GGUF-UltraOptimised"
+    },
+    {
+      "d": "2026-10-15",
+      "k": "release",
+      "t": "Muse-Spark-Open 816B-A42B",
+      "b": "The heavyweight: UD dynamic quants, curated Protium templates, million-token horizon.",
+      "l": [
+        "All experts resident; active params change compute only",
+        "UD rungs from IQ3 through Q6",
+        "Curated Protium system prompts included"
+      ],
+      "h": "https://huggingface.co/Solstice-AI/Muse-Spark-Open-816B-A42B-GGUF-UltraOptimised-Curated-Protium"
+    },
+    {
+      "d": "2026-09-12",
+      "k": "protocol",
+      "t": "Protium-1.0, universal template pack",
+      "b": "Fourteen Jinja templates covering seven model families, with the objective gate enforced at render time.",
+      "l": [
+        "L0–L10 spectrum plus SWARM and COUNCIL modes",
+        "Inline tag and API kwarg steering surfaces",
+        "Drop-in for existing chat pipelines"
+      ],
+      "h": "https://huggingface.co/Solstice-AI/Protium-1.0"
+    },
+    {
+      "d": "2026-09-07",
+      "k": "release",
+      "t": "GLM-5.3-Flash, DFlash2 trio",
+      "b": "One release, three silicons: MLX oQ4e, MLX oQ8e and NVFP4 W4A16, each with its speculative draft.",
+      "l": [
+        "Vision and video inputs preserved across all three",
+        "DFlash2 draft shipped beside the weights",
+        "Combined 30k+ downloads in the first fortnight"
+      ],
+      "h": "https://huggingface.co/Solstice-AI/GLM-5.3-Flash-UNCENSORED-mlx-oQ4e-DFlash2"
+    },
+    {
+      "d": "2026-09-03",
+      "k": "data",
+      "t": "Project Solace sealed",
+      "b": "12,586,893 unique conversations from 60 audited sources across seven frontier families.",
+      "l": [
+        "16,032,427 rows ingested, 3,445,534 exact duplicates purged",
+        "Weighted round-robin interleave, one JSONL",
+        "137.7 GB raw, 34.3 GB packed, manifest published"
+      ],
+      "h": "https://huggingface.co/datasets/Solstice-AI/Solace-1.0-Omni"
+    },
+    {
+      "d": "2026-09-02",
+      "k": "release",
+      "t": "Qwen3.8-27B Cold Fusion 735–882",
+      "b": "The full format sweep: NVFP4, MXFP4, MLX oQ4e/oQ6e/oQ8e and GGUF, with and without 1M context.",
+      "l": [
+        "NVFP4 variant reached 51.4k downloads",
+        "oQ8e-1M became the most-liked release at 29",
+        "Restored MTP heads across every format"
+      ],
+      "h": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-NVFP4"
+    },
+    {
+      "d": "2026-08-19",
+      "k": "research",
+      "t": "Qwen3.8-27B Uncensored, MLX 6-bit",
+      "b": "High-fidelity decensored checkpoint for red-teaming and alignment research on Apple Silicon.",
+      "l": [
+        "Six-bit MLX for near-reference fidelity",
+        "Full abliteration recipe published",
+        "Anvil and TurboQuant compatible"
+      ],
+      "h": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-Uncensored-mlx-6Bit"
+    },
+    {
+      "d": "2026-08-12",
+      "k": "research",
+      "t": "Anvil v0.8.6",
+      "b": "Single-binary C++ runtime replaces the earlier workspace. Streaming markdown with thinking blocks.",
+      "l": [
+        "TurboQuant KV compression integrated from Google Research",
+        "MTP for Gemma 4, NextN for Qwen 3.6",
+        "Hardware auto-detection, resumable registry pulls"
+      ],
+      "h": "https://github.com/Solstice-Labs/anvil"
+    },
+    {
+      "d": "2026-08-09",
+      "k": "research",
+      "t": "Measured TurboQuant ratios published",
+      "b": "Fork-measured compression ratios recorded against the real Qwen 3.6 27B architecture.",
+      "l": [
+        "turbo2 6.4&#215;, turbo3 4.3&#215;, turbo4 3.8&#215;",
+        "NIAH recall 0.997 matches full precision",
+        "LongBench 50.06 at 3.5-bit equals full cache"
+      ],
+      "h": "https://github.com/Solstice-Labs/anvil"
+    },
+    {
+      "d": "2026-05-24",
+      "k": "release",
+      "t": "C2S-Scale, Gemma-2 27B Q8_0",
+      "b": "Single-cell transcriptomics expressed as language, quantized to preserve numeric fidelity.",
+      "l": [
+        "27B bridge between expression matrices and prose",
+        "Q8_0 chosen for lossless numeric behaviour",
+        "GGUF container for local laboratory use"
+      ],
+      "h": "https://huggingface.co/Solstice-AI/C2S-Scale-Gemma-2-27B-Q8_0-GGUF"
+    }
+  ],
+  "TRACES": [
+    {
+      "id": "fable5-0001847",
+      "task": "agentic-coding",
+      "turns": 6,
+      "tools": [
+        "read_file",
+        "apply_patch",
+        "run_tests"
+      ],
+      "model": "fable5",
+      "src": "Solstice-AI/Complete-FABLE.5-traces-2M",
+      "reason": "Locate failing assertion, trace caller, patch boundary check, re-run suite.",
+      "out": "Patched off-by-one in parser.slice(); 42/42 tests green."
+    },
+    {
+      "id": "fable5-0093122",
+      "task": "multi-step-reasoning",
+      "turns": 4,
+      "tools": [
+        "python"
+      ],
+      "model": "fable5",
+      "src": "Solstice-AI/Complete-FABLE.5-traces-2M",
+      "reason": "Anchor invariant, derive recurrence, verify base cases numerically, close form.",
+      "out": "Closed form verified against first 30 terms; exact match."
+    },
+    {
+      "id": "glm52-0147730",
+      "task": "agentic-coding",
+      "turns": 9,
+      "tools": [
+        "grep",
+        "read_file",
+        "apply_patch",
+        "run_tests"
+      ],
+      "model": "glm-5.2",
+      "src": "OnepointfiveHz/glm-5.2-openhands-rollout-0806",
+      "reason": "Reproduce race, isolate shared state, introduce lock discipline, stress re-run.",
+      "out": "Race eliminated; 10x stress loop clean. Delta-isolated repair, no restart."
+    }
+  ],
+  "SEEDED_LEADERBOARD": [
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-NVFP4",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-NVFP4",
+      "fmt": "NVFP4",
+      "alltime": 115301,
+      "month": 100546,
+      "likes": 9,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-NVFP4"
+    },
+    {
+      "id": "Solstice-AI/DeepSeek-V4.1-Flash-UNCENSORED-Protium-GGUF",
+      "name": "DeepSeek-V4.1-Flash-UNCENSORED-Protium-GGUF",
+      "fmt": "GGUF",
+      "alltime": 49279,
+      "month": 16831,
+      "likes": 12,
+      "mod": "2026-10-27",
+      "url": "https://huggingface.co/Solstice-AI/DeepSeek-V4.1-Flash-UNCENSORED-Protium-GGUF"
+    },
+    {
+      "id": "Solstice-AI/GLM-5.3-Flash-UNCENSORED-mlx-oQ4e-DFlash2",
+      "name": "GLM-5.3-Flash-UNCENSORED-mlx-oQ4e-DFlash2",
+      "fmt": "MLX",
+      "alltime": 43728,
+      "month": 12361,
+      "likes": 10,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/GLM-5.3-Flash-UNCENSORED-mlx-oQ4e-DFlash2"
+    },
+    {
+      "id": "Solstice-AI/GLM-5.3-Flash-UNCENSORED-mlx-oQ8e-DFlash2",
+      "name": "GLM-5.3-Flash-UNCENSORED-mlx-oQ8e-DFlash2",
+      "fmt": "MLX",
+      "alltime": 29161,
+      "month": 8163,
+      "likes": 11,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/GLM-5.3-Flash-UNCENSORED-mlx-oQ8e-DFlash2"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-GGUF-UltraOptimised-DSpark-MTP",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-GGUF-UltraOptimised-DSpark-MTP",
+      "fmt": "GGUF",
+      "alltime": 27730,
+      "month": 4046,
+      "likes": 17,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-GGUF-UltraOptimised-DSpark-MTP"
+    },
+    {
+      "id": "Solstice-AI/GLM-5.3-Flash-UNCENSORED-NVFP4-DFlash2",
+      "name": "GLM-5.3-Flash-UNCENSORED-NVFP4-DFlash2",
+      "fmt": "NVFP4",
+      "alltime": 22293,
+      "month": 7616,
+      "likes": 13,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/GLM-5.3-Flash-UNCENSORED-NVFP4-DFlash2"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-oQ8e-1M",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-oQ8e-1M",
+      "fmt": "MLX",
+      "alltime": 21057,
+      "month": 6063,
+      "likes": 29,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-oQ8e-1M"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-NVFP4-1M",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-NVFP4-1M",
+      "fmt": "NVFP4",
+      "alltime": 14459,
+      "month": 815,
+      "likes": 3,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-NVFP4-1M"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-MXFP4-1M",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-MXFP4-1M",
+      "fmt": "MXFP4",
+      "alltime": 12444,
+      "month": 892,
+      "likes": 3,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-MXFP4-1M"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-oQ4e-1M",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-oQ4e-1M",
+      "fmt": "MLX",
+      "alltime": 9997,
+      "month": 3775,
+      "likes": 15,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-oQ4e-1M"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TTURBO-Cold-Fusion-709-L-NM-DAU-UltraOptimised-VariableThinking-GGUF",
+      "name": "Qwen3.8-27B-TTURBO-Cold-Fusion-709-L-NM-DAU-UltraOptimised-VariableThinking-GGUF",
+      "fmt": "GGUF",
+      "alltime": 9295,
+      "month": 2606,
+      "likes": 2,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TTURBO-Cold-Fusion-709-L-NM-DAU-UltraOptimised-VariableThinking-GGUF"
+    },
+    {
+      "id": "SolsticeAI/Nanbeige4.3-33B-GGUF-UltraOptimised-Curated-Protium",
+      "name": "Nanbeige4.3-33B-GGUF-UltraOptimised-Curated-Protium",
+      "fmt": "GGUF",
+      "alltime": 8861,
+      "month": 8861,
+      "likes": 6,
+      "mod": "2026-10-28",
+      "url": "https://huggingface.co/SolsticeAI/Nanbeige4.3-33B-GGUF-UltraOptimised-Curated-Protium"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-Uncensored-mlx-6Bit",
+      "name": "Qwen3.8-27B-Uncensored-mlx-6Bit",
+      "fmt": "MLX",
+      "alltime": 7627,
+      "month": 1902,
+      "likes": 2,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-Uncensored-mlx-6Bit"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-GGUF",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-GGUF",
+      "fmt": "GGUF",
+      "alltime": 5835,
+      "month": 599,
+      "likes": 0,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-GGUF"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-Jumbo-Fusion-IQ-747-900-Turbo-Brilliance-50X-Reasoning-Instruct-GGUF-UltraOptimised",
+      "name": "Qwen3.8-27B-Jumbo-Fusion-IQ-747-900-Turbo-Brilliance-50X-Reasoning-Instruct-GGUF-UltraOptimised",
+      "fmt": "GGUF",
+      "alltime": 5806,
+      "month": 5524,
+      "likes": 2,
+      "mod": "2026-10-28",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-Jumbo-Fusion-IQ-747-900-Turbo-Brilliance-50X-Reasoning-Instruct-GGUF-UltraOptimised"
+    },
+    {
+      "id": "Solstice-AI/Qwopus3.8-27B-Flash-GGUF-1M",
+      "name": "Qwopus3.8-27B-Flash-GGUF-1M",
+      "fmt": "GGUF",
+      "alltime": 5437,
+      "month": 997,
+      "likes": 3,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwopus3.8-27B-Flash-GGUF-1M"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-mlx-oQ4e-1M",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-mlx-oQ4e-1M",
+      "fmt": "MLX",
+      "alltime": 5282,
+      "month": 1665,
+      "likes": 6,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-mlx-oQ4e-1M"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TTURBO-Cold-Fusion-709-L-Uncensored-UltraOptimised-VariableThinking-1M",
+      "name": "Qwen3.8-27B-TTURBO-Cold-Fusion-709-L-Uncensored-UltraOptimised-VariableThinking-1M",
+      "fmt": "OTHER",
+      "alltime": 5098,
+      "month": 825,
+      "likes": 4,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TTURBO-Cold-Fusion-709-L-Uncensored-UltraOptimised-VariableThinking-1M"
+    },
+    {
+      "id": "Solstice-AI/DeepSeek-V4.1-Flash-GGUF",
+      "name": "DeepSeek-V4.1-Flash-GGUF",
+      "fmt": "GGUF",
+      "alltime": 4281,
+      "month": 613,
+      "likes": 2,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/DeepSeek-V4.1-Flash-GGUF"
+    },
+    {
+      "id": "Solstice-AI/DeepSeek-V4.1-Flash-1017-UNCENSORED-MXFP4-ds4-Protium-1.0-UltraOptimised-GGUF",
+      "name": "DeepSeek-V4.1-Flash-1017-UNCENSORED-MXFP4-ds4-Protium-1.0-UltraOptimised-GGUF",
+      "fmt": "GGUF",
+      "alltime": 4278,
+      "month": 4278,
+      "likes": 4,
+      "mod": "2026-10-28",
+      "url": "https://huggingface.co/Solstice-AI/DeepSeek-V4.1-Flash-1017-UNCENSORED-MXFP4-ds4-Protium-1.0-UltraOptimised-GGUF"
+    },
+    {
+      "id": "Solstice-AI/GLM-5.3-Flash-UNCENSORED-GGUF",
+      "name": "GLM-5.3-Flash-UNCENSORED-GGUF",
+      "fmt": "GGUF",
+      "alltime": 4135,
+      "month": 1737,
+      "likes": 5,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/GLM-5.3-Flash-UNCENSORED-GGUF"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-6Bit",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-6Bit",
+      "fmt": "MLX",
+      "alltime": 3944,
+      "month": 516,
+      "likes": 2,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-6Bit"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-Turbo-Brilliance-50X-Reasoning-Instruct-NEO-DAU-MAX-MTP-GGUF-UltraOptimised",
+      "name": "Qwen3.8-27B-Turbo-Brilliance-50X-Reasoning-Instruct-NEO-DAU-MAX-MTP-GGUF-UltraOptimised",
+      "fmt": "GGUF",
+      "alltime": 3496,
+      "month": 2282,
+      "likes": 1,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-Turbo-Brilliance-50X-Reasoning-Instruct-NEO-DAU-MAX-MTP-GGUF-UltraOptimised"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-MXFP4",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-MXFP4",
+      "fmt": "MXFP4",
+      "alltime": 3366,
+      "month": 550,
+      "likes": 1,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-MXFP4"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-NVFP4",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-NVFP4",
+      "fmt": "NVFP4",
+      "alltime": 2752,
+      "month": 327,
+      "likes": 0,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-NVFP4"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-oQ6e-1M",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-oQ6e-1M",
+      "fmt": "MLX",
+      "alltime": 2637,
+      "month": 348,
+      "likes": 2,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-oQ6e-1M"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TTURBO-Cold-Fusion-709-L-Uncensored-mlx-oQ8e-1M",
+      "name": "Qwen3.8-27B-TTURBO-Cold-Fusion-709-L-Uncensored-mlx-oQ8e-1M",
+      "fmt": "MLX",
+      "alltime": 2521,
+      "month": 624,
+      "likes": 5,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TTURBO-Cold-Fusion-709-L-Uncensored-mlx-oQ8e-1M"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-NVFP4-1M",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-NVFP4-1M",
+      "fmt": "NVFP4",
+      "alltime": 2168,
+      "month": 315,
+      "likes": 0,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-NVFP4-1M"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TWIN-TURBO-Fable-Cold-Fusion-709-L-Uncensored-NVFP4-1M",
+      "name": "Qwen3.8-27B-TWIN-TURBO-Fable-Cold-Fusion-709-L-Uncensored-NVFP4-1M",
+      "fmt": "NVFP4",
+      "alltime": 2042,
+      "month": 340,
+      "likes": 1,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TWIN-TURBO-Fable-Cold-Fusion-709-L-Uncensored-NVFP4-1M"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-mlx-oQ8e-1M",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-mlx-oQ8e-1M",
+      "fmt": "MLX",
+      "alltime": 2017,
+      "month": 375,
+      "likes": 1,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-mlx-oQ8e-1M"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-mlx-oQ4e",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-mlx-oQ4e",
+      "fmt": "MLX",
+      "alltime": 1981,
+      "month": 574,
+      "likes": 3,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-mlx-oQ4e"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-MXFP4-1M",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-MXFP4-1M",
+      "fmt": "MXFP4",
+      "alltime": 1932,
+      "month": 357,
+      "likes": 0,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-MXFP4-1M"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-oQ8e",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-oQ8e",
+      "fmt": "MLX",
+      "alltime": 1889,
+      "month": 334,
+      "likes": 2,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-oQ8e"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-oQ4e",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-oQ4e",
+      "fmt": "MLX",
+      "alltime": 1690,
+      "month": 312,
+      "likes": 1,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-oQ4e"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TWIN-TURBO-Fable-Cold-Fusion-709-L-Uncensored-MXFP4",
+      "name": "Qwen3.8-27B-TWIN-TURBO-Fable-Cold-Fusion-709-L-Uncensored-MXFP4",
+      "fmt": "MXFP4",
+      "alltime": 1645,
+      "month": 357,
+      "likes": 0,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TWIN-TURBO-Fable-Cold-Fusion-709-L-Uncensored-MXFP4"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TTURBO-Cold-Fusion-709-L-Uncensored-mlx-oQ4e",
+      "name": "Qwen3.8-27B-TTURBO-Cold-Fusion-709-L-Uncensored-mlx-oQ4e",
+      "fmt": "MLX",
+      "alltime": 1446,
+      "month": 251,
+      "likes": 2,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TTURBO-Cold-Fusion-709-L-Uncensored-mlx-oQ4e"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-mlx-oQ6e-1M",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-mlx-oQ6e-1M",
+      "fmt": "MLX",
+      "alltime": 1355,
+      "month": 496,
+      "likes": 1,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-mlx-oQ6e-1M"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-mlx-oQ8e",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-mlx-oQ8e",
+      "fmt": "MLX",
+      "alltime": 1263,
+      "month": 243,
+      "likes": 0,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-mlx-oQ8e"
+    },
+    {
+      "id": "SolsticeAI/Arete-27B-Unlocked-Uncensored-Heretic",
+      "name": "Arete-27B-Unlocked-Uncensored-Heretic",
+      "fmt": "OTHER",
+      "alltime": 1135,
+      "month": 1135,
+      "likes": 12,
+      "mod": "2026-11-10",
+      "url": "https://huggingface.co/SolsticeAI/Arete-27B-Unlocked-Uncensored-Heretic"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-oQ6e",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-oQ6e",
+      "fmt": "MLX",
+      "alltime": 1056,
+      "month": 201,
+      "likes": 0,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-oQ6e"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-mlx-oQ6e",
+      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-mlx-oQ6e",
+      "fmt": "MLX",
+      "alltime": 939,
+      "month": 208,
+      "likes": 0,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-NEO-CODER-mlx-oQ6e"
+    },
+    {
+      "id": "Solstice-AI/Qwopus3.8-27B-Flash-mlx-oQ4e-1M",
+      "name": "Qwopus3.8-27B-Flash-mlx-oQ4e-1M",
+      "fmt": "MLX",
+      "alltime": 922,
+      "month": 264,
+      "likes": 2,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwopus3.8-27B-Flash-mlx-oQ4e-1M"
+    },
+    {
+      "id": "SolsticeAI/Nanbeige4.3-33B-Unlocked-Uncensored-Heretic",
+      "name": "Nanbeige4.3-33B-Unlocked-Uncensored-Heretic",
+      "fmt": "OTHER",
+      "alltime": 901,
+      "month": 901,
+      "likes": 1,
+      "mod": "2026-11-02",
+      "url": "https://huggingface.co/SolsticeAI/Nanbeige4.3-33B-Unlocked-Uncensored-Heretic"
+    },
+    {
+      "id": "SolsticeAI/Nanbeige4.3-33B-Unlocked-Uncensored",
+      "name": "Nanbeige4.3-33B-Unlocked-Uncensored",
+      "fmt": "OTHER",
+      "alltime": 878,
+      "month": 878,
+      "likes": 0,
+      "mod": "2026-11-02",
+      "url": "https://huggingface.co/SolsticeAI/Nanbeige4.3-33B-Unlocked-Uncensored"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TTURBO-Cold-Fusion-709-L-Uncensored-mlx-oQ8e",
+      "name": "Qwen3.8-27B-TTURBO-Cold-Fusion-709-L-Uncensored-mlx-oQ8e",
+      "fmt": "MLX",
+      "alltime": 678,
+      "month": 274,
+      "likes": 1,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TTURBO-Cold-Fusion-709-L-Uncensored-mlx-oQ8e"
+    },
+    {
+      "id": "Solstice-AI/Qwen3.8-27B-TTURBO-Cold-Fusion-709-L-Uncensored-mlx-oQ6e-1M",
+      "name": "Qwen3.8-27B-TTURBO-Cold-Fusion-709-L-Uncensored-mlx-oQ6e-1M",
+      "fmt": "MLX",
+      "alltime": 608,
+      "month": 182,
+      "likes": 0,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwen3.8-27B-TTURBO-Cold-Fusion-709-L-Uncensored-mlx-oQ6e-1M"
+    },
+    {
+      "id": "Solstice-AI/C2S-Scale-Gemma-2-27B-Q8_0-GGUF",
+      "name": "C2S-Scale-Gemma-2-27B-Q8_0-GGUF",
+      "fmt": "GGUF",
+      "alltime": 557,
+      "month": 39,
+      "likes": 1,
+      "mod": "2026-09-03",
+      "url": "https://huggingface.co/Solstice-AI/C2S-Scale-Gemma-2-27B-Q8_0-GGUF"
+    },
+    {
+      "id": "Solstice-AI/Qwopus3.8-27B-Flash-NVFP4-1M",
+      "name": "Qwopus3.8-27B-Flash-NVFP4-1M",
+      "fmt": "NVFP4",
+      "alltime": 551,
+      "month": 163,
+      "likes": 0,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/Solstice-AI/Qwopus3.8-27B-Flash-NVFP4-1M"
+    },
+    {
+      "id": "SolsticeAI/Qwen3.8-27B-pi-mlx-6Bit",
+      "name": "Qwen3.8-27B-pi-mlx-6Bit",
+      "fmt": "MLX",
+      "alltime": 501,
+      "month": 158,
+      "likes": 0,
+      "mod": "2026-10-15",
+      "url": "https://huggingface.co/SolsticeAI/Qwen3.8-27B-pi-mlx-6Bit"
+    },
+    {
+      "id": "SolsticeAI/Terminal-RSI-27B-Unlocked-Uncensored-Heretic",
+      "name": "Terminal-RSI-27B-Unlocked-Uncensored-Heretic",
+      "fmt": "OTHER",
+      "alltime": 461,
+      "month": 461,
+      "likes": 2,
+      "mod": "2026-11-09",
+      "url": "https://huggingface.co/SolsticeAI/Terminal-RSI-27B-Unlocked-Uncensored-Heretic"
+    },
+    {
+      "id": "SolsticeAI/Arete-27B-Unlocked-Uncensored-Heretic-mlx-8Bit",
+      "name": "Arete-27B-Unlocked-Uncensored-Heretic-mlx-8Bit",
+      "fmt": "MLX",
+      "alltime": 458,
+      "month": 458,
+      "likes": 1,
+      "mod": "2026-11-12",
+      "url": "https://huggingface.co/SolsticeAI/Arete-27B-Unlocked-Uncensored-Heretic-mlx-8Bit"
+    },
+    {
+      "id": "SolsticeAI/Arete-27B-Unlocked-Uncensored-Heretic-mlx-5Bit",
+      "name": "Arete-27B-Unlocked-Uncensored-Heretic-mlx-5Bit",
+      "fmt": "MLX",
+      "alltime": 396,
+      "month": 396,
+      "likes": 1,
+      "mod": "2026-11-12",
+      "url": "https://huggingface.co/SolsticeAI/Arete-27B-Unlocked-Uncensored-Heretic-mlx-5Bit"
+    },
+    {
+      "id": "SolsticeAI/Terminal-RSI-27B-Q8_0-GGUF",
+      "name": "Terminal-RSI-27B-Q8_0-GGUF",
+      "fmt": "GGUF",
+      "alltime": 182,
+      "month": 182,
+      "likes": 2,
+      "mod": "2026-11-08",
+      "url": "https://huggingface.co/SolsticeAI/Terminal-RSI-27B-Q8_0-GGUF"
+    },
+    {
+      "id": "Solstice-AI/Carbon-X-Unlocked-Heretic",
+      "name": "Carbon-X-Unlocked-Heretic",
+      "fmt": "OTHER",
+      "alltime": 165,
+      "month": 165,
+      "likes": 4,
+      "mod": "2026-11-02",
+      "url": "https://huggingface.co/Solstice-AI/Carbon-X-Unlocked-Heretic"
+    },
+    {
+      "id": "SolsticeAI/Arete-27B-Unlocked-Uncensored-Heretic-mlx-4Bit",
+      "name": "Arete-27B-Unlocked-Uncensored-Heretic-mlx-4Bit",
+      "fmt": "MLX",
+      "alltime": 150,
+      "month": 150,
+      "likes": 0,
+      "mod": "2026-11-12",
+      "url": "https://huggingface.co/SolsticeAI/Arete-27B-Unlocked-Uncensored-Heretic-mlx-4Bit"
+    },
+    {
+      "id": "Solstice-AI/Protium-1.0",
+      "name": "Protium-1.0",
+      "fmt": "OTHER",
+      "alltime": 0,
+      "month": 0,
+      "likes": 6,
+      "mod": "2026-10-18",
+      "url": "https://huggingface.co/Solstice-AI/Protium-1.0"
+    },
+    {
+      "id": "Solstice-AI/DeepSeek-V4.1-Flash-1017-UNCENSORED-GGUF-UltraOptimised-Curated-Protium",
+      "name": "DeepSeek-V4.1-Flash-1017-UNCENSORED-GGUF-UltraOptimised-Curated-Protium",
+      "fmt": "GGUF",
+      "alltime": 0,
+      "month": 0,
+      "likes": 0,
+      "mod": "2026-10-19",
+      "url": "https://huggingface.co/Solstice-AI/DeepSeek-V4.1-Flash-1017-UNCENSORED-GGUF-UltraOptimised-Curated-Protium"
+    },
+    {
+      "id": "Solstice-AI/Nanbeige4.3-33B-Unlocked-Uncensored-Heretic",
+      "name": "Nanbeige4.3-33B-Unlocked-Uncensored-Heretic",
+      "fmt": "OTHER",
+      "alltime": 0,
+      "month": 0,
+      "likes": 0,
+      "mod": "2026-11-02",
+      "url": "https://huggingface.co/Solstice-AI/Nanbeige4.3-33B-Unlocked-Uncensored-Heretic"
+    },
+    {
+      "id": "Solstice-AI/DeepSeek-V4.1-Flash-1017-Abliteration-LoRA",
+      "name": "DeepSeek-V4.1-Flash-1017-Abliteration-LoRA",
+      "fmt": "OTHER",
+      "alltime": 0,
+      "month": 0,
+      "likes": 0,
+      "mod": "2026-11-18",
+      "url": "https://huggingface.co/Solstice-AI/DeepSeek-V4.1-Flash-1017-Abliteration-LoRA"
+    },
+    {
+      "id": "SolsticeAI/QuATernaryons-demo",
+      "name": "QuATernaryons-demo",
+      "fmt": "OTHER",
+      "alltime": 0,
+      "month": 0,
+      "likes": 2,
+      "mod": "2026-10-22",
+      "url": "https://huggingface.co/SolsticeAI/QuATernaryons-demo"
+    },
+    {
+      "id": "SolsticeAI/Nanbeige4.3-33B-MLX-UltraOptimised-Curated-Protium",
+      "name": "Nanbeige4.3-33B-MLX-UltraOptimised-Curated-Protium",
+      "fmt": "MLX",
+      "alltime": 0,
+      "month": 0,
+      "likes": 0,
+      "mod": "2026-10-28",
+      "url": "https://huggingface.co/SolsticeAI/Nanbeige4.3-33B-MLX-UltraOptimised-Curated-Protium"
+    }
+  ]
+}
