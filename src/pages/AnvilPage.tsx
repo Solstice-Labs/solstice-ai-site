@@ -31,11 +31,8 @@ export function AnvilPage() {
       <section className="page-hero">
         <div className="wrap">
           <Reveal>
-            <h1>Forge anything.</h1>
-            <p className="lede" style={{ marginTop: 18 }}>
-              Anvil is a terminal-first local AI engine. One binary, zero runtime dependencies, no
-              background daemon. Version 0.8.6, C++, MIT.
-            </p>
+            <h1>Anvil.</h1>
+            <p className="muted" style={{ marginTop: 18 }}>0.8.6 · C++ · MIT</p>
           </Reveal>
         </div>
       </section>
@@ -43,11 +40,7 @@ export function AnvilPage() {
       <section className="section">
         <div className="wrap split">
           <Reveal>
-            <h2>Two commands. No daemon.</h2>
-            <p className="lede" style={{ marginTop: 16 }}>
-              Anvil auto-detects CPU, GPU and RAM, pulls GGUF from Ollama and Hugging Face, and
-              remembers per-model profiles. Zero telemetry.
-            </p>
+            <h2>Quickstart.</h2>
             <div className="row">
               <a className="btn btn-primary" href="https://github.com/Solstice-Labs/anvil" target="_blank" rel="noopener noreferrer">
                 Anvil source
@@ -80,11 +73,8 @@ anvil run model.gguf --ctx 128000 --type-k turbo4 --type-v turbo3 --mtp`}</pre>
       <section className="section">
         <div className="wrap">
           <Reveal>
-            <h2>Break the memory wall.</h2>
-            <p className="lede" style={{ marginTop: 16 }}>
-              Steer the cache budget live. Reference points are the published 1M-token figures.
-              Turbo ratios measured in the Anvil repository: 4-bit 3.8x, 3-bit 4.3x, 2-bit 6.4x.
-            </p>
+            <h2>KV cache.</h2>
+            <p className="muted" style={{ marginTop: 16 }}>4-bit 3.8x · 3-bit 4.3x · 2-bit 6.4x</p>
           </Reveal>
           <div className="lab" style={{ marginTop: 36 }}>
             <div className="panel controls">
@@ -235,10 +225,7 @@ anvil run model.gguf --ctx 128000 --type-k turbo4 --type-v turbo3 --mtp`}</pre>
           <Reveal>
             <p className="muted">Google Research</p>
             <h3>TurboQuant, QJL, PolarQuant</h3>
-            <p className="prose" style={{ marginTop: 12 }}>
-              Online vector quantization with near-optimal distortion. FWHT rotation plus a 1-bit QJL
-              residual stage. Zandieh, Daliri, Hadian and Mirrokni, ICLR 2026.
-            </p>
+            <p className="muted" style={{ marginTop: 12 }}>Zandieh, Daliri, Hadian, Mirrokni · ICLR 2026</p>
             <a href="https://arxiv.org/abs/2504.19874" target="_blank" rel="noopener noreferrer">
               arXiv:2504.19874
             </a>
@@ -246,10 +233,7 @@ anvil run model.gguf --ctx 128000 --type-k turbo4 --type-v turbo3 --mtp`}</pre>
           <Reveal delay={0.08}>
             <p className="muted">Solstice-Labs</p>
             <h3>Anvil runtime</h3>
-            <p className="prose" style={{ marginTop: 12 }}>
-              Single-binary C++ engine, hardware auto-detection, resumable registry pulls, persistent
-              per-model profiles, and fused Metal kernels in turboquant-mlx.
-            </p>
+            <p className="muted" style={{ marginTop: 12 }}>C++ · turboquant-mlx</p>
             <a href="https://github.com/Solstice-Labs/anvil" target="_blank" rel="noopener noreferrer">
               github.com/Solstice-Labs/anvil
             </a>

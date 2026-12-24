@@ -65,7 +65,7 @@ const CREDITS = [
   },
   {
     who: "Solstice-AI and Solstice-Labs",
-    what: "What is actually ours",
+    what: "Solstice-AI and Solstice-Labs",
     body: "The audit and curation pipeline. Protium-1.0. Anvil and turboquant-mlx. Equinox. The checkpoint release operation across five hardware formats.",
     href: GITHUB,
   },
@@ -78,10 +78,6 @@ export function FoundryPage() {
         <div className="wrap">
           <Reveal>
             <h1>The Foundry.</h1>
-            <p className="lede" style={{ marginTop: 18 }}>
-              SolsticeAI Foundry is a separate community workspace for open-source releases, fine-tunes
-              and inference experiments. It is distinct from the Solstice-AI research org.
-            </p>
           </Reveal>
         </div>
       </section>
@@ -90,10 +86,6 @@ export function FoundryPage() {
           <Reveal>
             <p className="muted">Research org, primary</p>
             <h2>Solstice-AI</h2>
-            <p className="lede" style={{ marginTop: 16 }}>
-              The main organisation: open checkpoints, four corpora, two Spaces including Mission
-              Control.
-            </p>
             <p className="muted">49 models, 4 datasets, 2 spaces</p>
             <div className="row">
               <a className="btn btn-primary" href={HF} target="_blank" rel="noopener noreferrer">
@@ -104,10 +96,6 @@ export function FoundryPage() {
           <Reveal delay={0.08}>
             <p className="muted">Community workspace</p>
             <h2>SolsticeAI Foundry</h2>
-            <p className="lede" style={{ marginTop: 16 }}>
-              A separate community org hosting open-source model releases, fine-tunes and inference
-              experiments. Everything under this namespace is community-contributed.
-            </p>
             <div className="row">
               <a className="btn btn-primary" href="https://huggingface.co/SolsticeAIFoundry" target="_blank" rel="noopener noreferrer">
                 Open Foundry
@@ -135,11 +123,7 @@ export function FoundryPage() {
       </section>
       <section className="section">
         <div className="wrap">
-          <h2>Named shoulders.</h2>
-          <p className="lede" style={{ marginTop: 16 }}>
-            Solstice builds the integration and curation layer. The algorithms underneath belong to the
-            people who proved them.
-          </p>
+          <h2>Credits.</h2>
           <div className="list-plain" style={{ marginTop: 28 }}>
             {CREDITS.map((c) => (
               <a className="list-row" key={c.who} href={c.href} target="_blank" rel="noopener noreferrer">

@@ -81,11 +81,7 @@ export function ProtiumPage() {
       <section className="page-hero">
         <div className="wrap">
           <Reveal>
-            <h1>Think as hard as the problem deserves.</h1>
-            <p className="lede" style={{ marginTop: 18 }}>
-              Protium-1.0 is an objective-gated cognitive architecture for open-weight models. Fourteen
-              templates cover seven families.
-            </p>
+            <h1>Protium.</h1>
           </Reveal>
         </div>
       </section>
@@ -93,18 +89,17 @@ export function ProtiumPage() {
       <section className="section">
         <div className="wrap split">
           <Reveal>
-            <h2>No loops. No filler.</h2>
+            <h2>Protocol.</h2>
             <div className="list-plain" style={{ marginTop: 28 }}>
               {[
                 ["Token-1 target anchoring", "Termination criteria lock before the first deductive step."],
                 ["Forward-only deduction", "No rhetorical hesitation in the attention cache."],
                 ["Objective-gated early exit", "Deliberation ends the moment the anchor is verified."],
                 ["Delta-isolated repair", "Contradictions fix only the broken parameter."],
-              ].map(([t, b]) => (
+              ].map(([t]) => (
                 <div className="list-row" key={t}>
                   <div>
                     <h3>{t}</h3>
-                    <p className="muted">{b}</p>
                   </div>
                 </div>
               ))}
@@ -142,11 +137,7 @@ export function ProtiumPage() {
       <section className="section">
         <div className="wrap">
           <Reveal>
-            <h2>Watch the gate close.</h2>
-            <p className="lede" style={{ marginTop: 16 }}>
-              A faithful illustration of the protocol. Pick a tier and a problem, run the trace, and
-              watch deliberation stop at the verification gate.
-            </p>
+            <h2>Objective gate.</h2>
           </Reveal>
           <div className="toolbar">
             <label className="field-label">
@@ -211,10 +202,6 @@ export function ProtiumPage() {
         <div className="wrap split">
           <Reveal>
             <h2>Drop-in templates.</h2>
-            <p className="lede" style={{ marginTop: 16 }}>
-              Inline tags for prompt steering, kwargs for API steering. Fourteen Jinja templates cover
-              Qwen, DeepSeek, Llama-3, Mistral, Gemma and GLM.
-            </p>
             <div className="row">
               <a className="btn btn-primary" href={`${HF}/Protium-1.0`} target="_blank" rel="noopener noreferrer">
                 Get Protium-1.0

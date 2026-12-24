@@ -38,11 +38,7 @@ export function DataPage() {
       <section className="page-hero">
         <div className="wrap">
           <Reveal>
-            <h1>Data with a paper trail.</h1>
-            <p className="lede" style={{ marginTop: 18 }}>
-              Every source audited by hand. Every upstream author credited. Deduplication is exact, not
-              fuzzy.
-            </p>
+            <h1>Project Solace.</h1>
           </Reveal>
         </div>
       </section>
@@ -52,11 +48,6 @@ export function DataPage() {
           <Reveal>
             <p className="muted">Project Solace, gated, May to August 2026</p>
             <h2>Solace-1.0-Omni</h2>
-            <p className="lede" style={{ marginTop: 16 }}>
-              12,586,893 unique frontier conversations from 60 hand-audited sources across seven model
-              families. Universal schema merge, exact SHA-256 deduplication, weighted round-robin
-              interleave, one JSONL.
-            </p>
             <p className="muted">12.6M conversations, 60 sources, 137.7 GB raw, 34.3 GB packed</p>
             <div className="row">
               <a className="btn btn-primary" href={`${HFD}/Solace-1.0-Omni`} target="_blank" rel="noopener noreferrer">
@@ -67,10 +58,6 @@ export function DataPage() {
           <Reveal delay={0.08}>
             <p className="muted">Agentic traces, MIT</p>
             <h2>Complete-FABLE.5-traces-2M</h2>
-            <p className="lede" style={{ marginTop: 16 }}>
-              2,006,487 fully deduplicated coding and multi-step reasoning trajectories. Tool calls,
-              reasoning content and full multi-turn histories preserved verbatim.
-            </p>
             <p className="muted">2.0M rows, MIT licence</p>
             <div className="row">
               <a
@@ -211,11 +198,7 @@ export function DataPage() {
       <section className="section">
         <div className="wrap split">
           <Reveal>
-            <h2>What a row looks like.</h2>
-            <p className="lede" style={{ marginTop: 16 }}>
-              Every example is a single JSON line in OpenAI messages format, tagged with source and
-              model. These three excerpts follow the real schema.
-            </p>
+            <h2>Row schema.</h2>
             <div className="table-wrap" style={{ marginTop: 24 }}>
               <table>
                 <thead>

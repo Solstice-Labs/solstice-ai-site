@@ -18,9 +18,6 @@ export function LogPage() {
         <div className="wrap">
           <Reveal>
             <h1>The log.</h1>
-            <p className="lede" style={{ marginTop: 18 }}>
-              Every drop, dated and described. Releases, corpora, protocol revisions and research notes.
-            </p>
           </Reveal>
         </div>
       </section>

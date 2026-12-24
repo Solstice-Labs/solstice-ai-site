@@ -47,9 +47,6 @@ export function LeaderboardPage() {
         <div className="wrap">
           <Reveal>
             <h1>Model leaderboard.</h1>
-            <p className="lede" style={{ marginTop: 18 }}>
-              Live all-time downloads from the Hugging Face registry for Solstice-AI and SolsticeAI.
-            </p>
           </Reveal>
         </div>
       </section>

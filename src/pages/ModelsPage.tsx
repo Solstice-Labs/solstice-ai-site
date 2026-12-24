@@ -56,9 +56,6 @@ export function ModelsPage() {
         <div className="wrap">
           <Reveal>
             <h1>The catalog.</h1>
-            <p className="lede" style={{ marginTop: 18 }}>
-              Search, filter and compare featured releases, or browse the full org on Hugging Face.
-            </p>
           </Reveal>
         </div>
       </section>

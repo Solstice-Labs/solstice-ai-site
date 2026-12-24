@@ -51,11 +51,7 @@ export function ResearchPage() {
       <section className="page-hero">
         <div className="wrap">
           <Reveal>
-            <h1>Every bit earns its place.</h1>
-            <p className="lede" style={{ marginTop: 18 }}>
-              Precision ladders, speculative velocity, reproducible decensoring, and science lines for
-              genomics and single-cell biology.
-            </p>
+            <h1>Precision ladders.</h1>
           </Reveal>
         </div>
       </section>
@@ -64,10 +60,6 @@ export function ResearchPage() {
         <div className="wrap">
           <Reveal>
             <h2>Quantization lab.</h2>
-            <p className="lede" style={{ marginTop: 16 }}>
-              Weight maths is real. Quality retention is an illustrative curve, not a benchmark.
-              Measured evals ship on each release card.
-            </p>
           </Reveal>
           <div className="lab" style={{ marginTop: 32 }}>
             <div className="panel controls">
@@ -170,11 +162,7 @@ export function ResearchPage() {
       <section className="section">
         <div className="wrap">
           <Reveal>
-            <h2>Decoded ahead of time.</h2>
-            <p className="lede" style={{ marginTop: 16 }}>
-              A small draft model proposes tokens. The target verifies the whole window in one pass.
-              Restored MTP heads and DSpark / DFlash2 drafts ship beside the weights.
-            </p>
+            <h2>Speculative decode.</h2>
           </Reveal>
           <div className="panel" style={{ marginTop: 28 }}>
             <p className="muted">Draft</p>
@@ -203,11 +191,7 @@ export function ResearchPage() {
       <section className="section">
         <div className="wrap split">
           <Reveal>
-            <h2>Heretic, with the recipe attached.</h2>
-            <p className="lede" style={{ marginTop: 16 }}>
-              Decensored releases ship configs, JSONL and SHA-256 sums so results rebuild byte for
-              byte. Heretic is p-e-w's project. Solstice-Labs maintains the Icarus fork.
-            </p>
+            <h2>Heretic recipes.</h2>
             <div className="row">
               <a className="btn btn-ghost" href="https://heretic-project.org/" target="_blank" rel="noopener noreferrer">
                 Heretic upstream
@@ -240,10 +224,7 @@ export function ResearchPage() {
           <Reveal>
             <p className="muted">Genomics, 14.8B</p>
             <h3>Carbon-X Unlocked</h3>
-            <p className="prose" style={{ marginTop: 12 }}>
-              DNA language modeling and variant-effect prediction, unlocked with a fully reproducible
-              Heretic recipe.
-            </p>
+            <p className="muted" style={{ marginTop: 12 }}>DNA language modeling · Heretic recipe</p>
             <a href={`${HF}/Carbon-X-Unlocked-Heretic`} target="_blank" rel="noopener noreferrer">
               View release
             </a>
@@ -251,10 +232,7 @@ export function ResearchPage() {
           <Reveal delay={0.08}>
             <p className="muted">Single-cell biology, Q8_0</p>
             <h3>C2S-Scale Gemma-2 27B</h3>
-            <p className="prose" style={{ marginTop: 12 }}>
-              Cell2Sentence: single-cell transcriptomics expressed as language, quantized at Q8_0 to
-              preserve numeric fidelity.
-            </p>
+            <p className="muted" style={{ marginTop: 12 }}>Cell2Sentence · Q8_0</p>
             <a href={`${HF}/C2S-Scale-Gemma-2-27B-Q8_0-GGUF`} target="_blank" rel="noopener noreferrer">
               View release
             </a>

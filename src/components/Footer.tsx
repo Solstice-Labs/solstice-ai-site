@@ -12,9 +12,6 @@ export function Footer() {
             SolsticeAI
           </Link>
           <p style={{ marginTop: 16 }}>
-            Efficient intelligence. Built for the real world. Open frontier infrastructure on Hugging Face.
-          </p>
-          <p>
             <a href={SITE}>solsticeai.ml</a>
           </p>
         </div>

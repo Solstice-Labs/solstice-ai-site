@@ -78,11 +78,7 @@ export function SystemsPage() {
       <section className="page-hero">
         <div className="wrap">
           <Reveal>
-            <h1>Fit it to your silicon.</h1>
-            <p className="lede" style={{ marginTop: 18 }}>
-              Tell the fitter what you have. It computes a usable memory budget, subtracts published
-              checkpoint sizes and a KV allowance, and returns releases that will load.
-            </p>
+            <h1>Systems fitter.</h1>
           </Reveal>
         </div>
       </section>

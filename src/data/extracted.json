@@ -4,25 +4,25 @@
       "tag": "L0, MORTAL",
       "name": "Instant Execution",
       "arch": "Thinking suppressed",
-      "work": "Conversational dialogue, zero-overhead classification and streaming tasks. The model simply answers."
+      "work": "Conversational dialogue, classification, streaming."
     },
     {
       "tag": "L1, HERMES",
       "name": "Rapid Instinct",
       "arch": "High-velocity verification",
-      "work": "Single-pass sanity checks, syntax validation, arithmetic confirmation. One breath of thought."
+      "work": "Single-pass sanity checks, syntax validation, arithmetic."
     },
     {
       "tag": "L2, APOLLO",
       "name": "Disciplined Deduction",
       "arch": "Linear constraint trace",
-      "work": "Parameter mapping, rule following and structured deduction along a single clean axis."
+      "work": "Parameter mapping, rule following, structured deduction."
     },
     {
       "tag": "L3, ARTEMIS",
       "name": "Boundary & Failure Audit",
       "arch": "Edge vulnerability probe",
-      "work": "Null and empty states, numeric limits, concurrency collisions. Hunts the edges first."
+      "work": "Null states, numeric limits, concurrency collisions."
     },
     {
       "tag": "L4, ATHENA",
@@ -34,19 +34,19 @@
       "tag": "L5, PROMETHEUS",
       "name": "Defensive Engineering",
       "arch": "Second-order impact modeling",
-      "work": "Fault tolerance, graceful degradation and scaling-lifecycle resilience. Thinks about what breaks next."
+      "work": "Fault tolerance, graceful degradation, scaling."
     },
     {
       "tag": "L6, SOLSTICE",
       "name": "Deep Systemic Derivation",
       "arch": "Multi-hypothesis synthesis",
-      "work": "Axiomatic proofs and competing-architecture stress tests. Our namesake tier — the turning point of thought."
+      "work": "Axiomatic proofs and competing-architecture stress tests."
     },
     {
       "tag": "L7, HYPERION",
       "name": "First-Principles Synthesis",
       "arch": "Ground-up decomposition",
-      "work": "Comprehensive decomposition across every logical surface, rebuilt from the ground up."
+      "work": "Decomposition across logical surfaces."
     },
     {
       "tag": "L8, EINSTEIN",
@@ -58,19 +58,19 @@
       "tag": "L9, ORACLE",
       "name": "Proof-Grade Authority",
       "arch": "Formal verification",
-      "work": "Exhaustive formal proofs and zero-placeholder production implementations. Nothing left unverified."
+      "work": "Formal proofs and production implementations."
     },
     {
       "tag": "L10, PROTEUS",
       "name": "Dynamic Adaptive",
       "arch": "Default, fluid impedance matching",
-      "work": "Auto-calibrated depth for every input: a whisper on lookups, full runway on proofs. The native default."
+      "work": "Auto-calibrated depth. Default tier."
     },
     {
       "tag": "MODE, SWARM",
       "name": "20-Perspective Swarm",
       "arch": "Divergent conceptual synthesis",
-      "work": "Twenty independent perspectives cross-pollinate, then converge on the strongest synthesis."
+      "work": "Twenty perspectives, then one synthesis."
     },
     {
       "tag": "MODE, COUNCIL",
