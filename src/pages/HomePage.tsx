@@ -15,6 +15,7 @@ export function HomePage() {
   return (
     <>
       <section className="hero">
+        <CelestialSun variant="hero" />
         <div className="hero-glow" />
         <div className="wrap">
           <div className="hero-copy">
