@@ -5,7 +5,7 @@ import { DitherVeil } from "../components/DitherVeil";
 import { Magnetic } from "../components/Magnetic";
 import { Reveal } from "../components/Reveal";
 import { Spotlight } from "../components/Spotlight";
-import { BENCH, FLAGSHIPS, HELIOS_VEIL_SRC, HF } from "../data/content";
+import { BENCH, CREATION_HANDS_SRC, FLAGSHIPS, HF } from "../data/content";
 import { fmtK } from "../lib/format";
 import { findLive, useLeaderboard } from "../lib/useLeaderboard";
 
@@ -17,7 +17,7 @@ export function HomePage() {
       <section className="hero">
         <CelestialSun />
         <div className="hero-glow" />
-        <div className={`wrap hero-grid ${HELIOS_VEIL_SRC ? "has-veil" : ""}`}>
+        <div className="wrap hero-grid has-veil">
           <Reveal>
             <h1>
               Ad Astra,
@@ -42,13 +42,11 @@ export function HomePage() {
               </Magnetic>
             </div>
           </Reveal>
-          {HELIOS_VEIL_SRC ? (
-            <DitherVeil
-              imageSrc={HELIOS_VEIL_SRC}
-              alt="Classical sculpture revealed through a titanium dither veil"
-              className="hero-veil"
-            />
-          ) : null}
+          <DitherVeil
+            imageSrc={CREATION_HANDS_SRC}
+            alt="Michelangelo, The Creation of Adam, the reaching hands"
+            className="hero-veil"
+          />
         </div>
       </section>
 
@@ -75,13 +73,6 @@ export function HomePage() {
               <p>Through the hard road, the stars.</p>
             </Reveal>
           </div>
-          {HELIOS_VEIL_SRC ? (
-            <DitherVeil
-              imageSrc={HELIOS_VEIL_SRC}
-              alt="Museum sculpture under a dither veil"
-              className="interlude-veil"
-            />
-          ) : null}
         </div>
       </section>
 

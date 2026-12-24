@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import type { CSSProperties } from "react";
 
 const INK = "#F5F4F0";
+const MID = "#B4AFA3";
 const BAYER = [
   [0, 32, 8, 40, 2, 34, 10, 42],
   [48, 16, 56, 24, 50, 18, 58, 26],
@@ -20,39 +21,28 @@ export type DitherVeilProps = {
   cell?: number;
   revealRadius?: number;
   linger?: number;
+  spark?: boolean;
   className?: string;
   style?: CSSProperties;
-};
-
-type Sample = {
-  r: number;
-  g: number;
-  b: number;
-  lum: number;
-  alpha: number;
 };
 
 function clamp(n: number, min = 0, max = 1) {
   return Math.min(max, Math.max(min, n));
 }
 
-function keyBlack(r: number, g: number, b: number) {
-  const lum = (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
-  const max = Math.max(r, g, b);
-  const min = Math.min(r, g, b);
-  const sat = max === 0 ? 0 : (max - min) / max;
-  if (lum < 0.035 && sat < 0.28) return 0;
-  if (lum < 0.12) return clamp((lum - 0.035) / 0.085);
-  return 1;
+function smoothstep(edge0: number, edge1: number, x: number) {
+  const t = clamp((x - edge0) / (edge1 - edge0));
+  return t * t * (3 - 2 * t);
 }
 
 export function DitherVeil({
   imageSrc,
   src,
   alt = "",
-  cell = 4,
-  revealRadius = 92,
-  linger = 0.92,
+  cell = 3,
+  revealRadius = 118,
+  linger = 0.9,
+  spark = true,
   className = "",
   style,
 }: DitherVeilProps) {
@@ -70,9 +60,9 @@ export function DitherVeil({
     if (!ctx) return;
 
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const coarse = window.matchMedia("(pointer: coarse)").matches;
     const image = new Image();
     image.decoding = "async";
-    image.crossOrigin = "anonymous";
 
     let raf = 0;
     let disposed = false;
@@ -80,10 +70,14 @@ export function DitherVeil({
     let height = 0;
     let cols = 0;
     let rows = 0;
-    let samples: Sample[] = [];
+    let lum = new Float32Array(0);
+    let feather = new Float32Array(0);
     let reveal = new Float32Array(0);
+    let colorCanvas = document.createElement("canvas");
     const pointer = { x: -9999, y: -9999, inside: false };
     let last = performance.now();
+    let born = 0;
+    let frame = { dx: 0, dy: 0, dw: 0, dh: 0 };
 
     const fit = () => {
       const rect = wrap.getBoundingClientRect();
@@ -98,15 +92,15 @@ export function DitherVeil({
       cols = Math.ceil(width / cell);
       rows = Math.ceil(height / cell);
       reveal = new Float32Array(cols * rows);
-      sampleImage();
+      paintSource();
     };
 
-    const sampleImage = () => {
+    const paintSource = () => {
       if (!image.naturalWidth) return;
-      const off = document.createElement("canvas");
-      off.width = width;
-      off.height = height;
-      const octx = off.getContext("2d", { willReadFrequently: true });
+      colorCanvas = document.createElement("canvas");
+      colorCanvas.width = width;
+      colorCanvas.height = height;
+      const octx = colorCanvas.getContext("2d", { willReadFrequently: true });
       if (!octx) return;
       octx.clearRect(0, 0, width, height);
       const scale = Math.min(width / image.naturalWidth, height / image.naturalHeight);
@@ -114,47 +108,92 @@ export function DitherVeil({
       const dh = image.naturalHeight * scale;
       const dx = (width - dw) / 2;
       const dy = (height - dh) / 2;
+      frame = { dx, dy, dw, dh };
       octx.drawImage(image, dx, dy, dw, dh);
+      octx.globalCompositeOperation = "destination-in";
+      const featherGrad = octx.createRadialGradient(
+        dx + dw * 0.5,
+        dy + dh * 0.48,
+        Math.min(dw, dh) * 0.28,
+        dx + dw * 0.5,
+        dy + dh * 0.5,
+        Math.max(dw, dh) * 0.62,
+      );
+      featherGrad.addColorStop(0, "rgba(0,0,0,1)");
+      featherGrad.addColorStop(0.72, "rgba(0,0,0,0.92)");
+      featherGrad.addColorStop(1, "rgba(0,0,0,0)");
+      octx.fillStyle = featherGrad;
+      octx.fillRect(0, 0, width, height);
+      octx.globalCompositeOperation = "source-over";
+
       const pixels = octx.getImageData(0, 0, width, height).data;
-      samples = new Array(cols * rows);
+      lum = new Float32Array(cols * rows);
+      feather = new Float32Array(cols * rows);
       for (let y = 0; y < rows; y++) {
         for (let x = 0; x < cols; x++) {
           const px = Math.min(width - 1, Math.floor(x * cell + cell / 2));
           const py = Math.min(height - 1, Math.floor(y * cell + cell / 2));
           const i = (py * width + px) * 4;
-          const r = pixels[i];
-          const g = pixels[i + 1];
-          const b = pixels[i + 2];
-          const edgeX = Math.min(px / width, 1 - px / width);
-          const edgeY = Math.min(py / height, 1 - py / height);
-          const vignette = clamp(Math.min(edgeX, edgeY) / 0.08);
-          const alpha = keyBlack(r, g, b) * vignette;
-          samples[y * cols + x] = {
-            r,
-            g,
-            b,
-            lum: (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255,
-            alpha,
-          };
+          const a = pixels[i + 3] / 255;
+          lum[y * cols + x] = ((0.2126 * pixels[i] + 0.7152 * pixels[i + 1] + 0.0722 * pixels[i + 2]) / 255) * a;
+          feather[y * cols + x] = a;
         }
       }
     };
 
+    const drawSpark = (now: number, strength: number) => {
+      if (!spark || strength < 0.04) return;
+      const x1 = frame.dx + frame.dw * 0.455;
+      const y1 = frame.dy + frame.dh * 0.4;
+      const x2 = frame.dx + frame.dw * 0.545;
+      const y2 = frame.dy + frame.dh * 0.355;
+      const pulse = 0.55 + 0.45 * Math.sin(now / 420);
+      ctx.save();
+      ctx.globalAlpha = strength * pulse;
+      ctx.strokeStyle = "#F5F4F0";
+      ctx.lineWidth = 1.15;
+      ctx.shadowColor = "rgba(245, 244, 240, 0.85)";
+      ctx.shadowBlur = 10;
+      ctx.beginPath();
+      ctx.moveTo(x1, y1);
+      ctx.quadraticCurveTo((x1 + x2) / 2, (y1 + y2) / 2 - 7, x2, y2);
+      ctx.stroke();
+      ctx.fillStyle = "#F5F4F0";
+      ctx.beginPath();
+      ctx.arc((x1 + x2) / 2, (y1 + y2) / 2 - 3, 1.6, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    };
+
     const draw = (now: number) => {
       if (disposed) return;
+      if (!born) born = now;
       const dt = Math.min(0.05, (now - last) / 1000);
       last = now;
       ctx.clearRect(0, 0, width, height);
 
-      const idleX = width * (0.5 + 0.28 * Math.sin(now / 2400));
-      const idleY = height * (0.46 + 0.18 * Math.cos(now / 3100));
-      const idlePulse = reduced ? 0 : 0.22 + 0.16 * (0.5 + 0.5 * Math.sin(now / 1700));
+      const age = now - born;
+      const intro = reduced ? 0 : clamp(1 - age / 2200);
+      const sweepX = frame.dx + frame.dw * (0.18 + 0.64 * clamp(age / 1800));
+      const gapX = frame.dx + frame.dw * 0.5;
+      const gapY = frame.dy + frame.dh * 0.39;
+      const auto = !reduced && (coarse || !pointer.inside);
+      const autoX = gapX + Math.sin(now / 2100) * frame.dw * 0.16;
+      const autoY = gapY + Math.cos(now / 2600) * frame.dh * 0.08;
+      const autoPulse = 0.28 + 0.18 * (0.5 + 0.5 * Math.sin(now / 1500));
+
+      let nearGap = 0;
+      if (pointer.inside) {
+        nearGap = clamp(1 - Math.hypot(pointer.x - gapX, pointer.y - gapY) / (revealRadius * 1.35));
+      } else if (auto) {
+        nearGap = 0.35 + 0.25 * Math.sin(now / 900);
+      }
 
       for (let y = 0; y < rows; y++) {
         for (let x = 0; x < cols; x++) {
           const i = y * cols + x;
-          const sample = samples[i];
-          if (!sample || sample.alpha < 0.04) {
+          const alpha = feather[i] ?? 0;
+          if (alpha < 0.03) {
             reveal[i] *= linger;
             continue;
           }
@@ -163,32 +202,62 @@ export function DitherVeil({
           let target = 0;
           if (pointer.inside) {
             const d = Math.hypot(cx - pointer.x, cy - pointer.y);
-            target = clamp(1 - d / revealRadius);
-            target = target * target * (3 - 2 * target);
-          } else if (!reduced) {
-            const d = Math.hypot(cx - idleX, cy - idleY);
-            target = clamp(1 - d / (revealRadius * 1.35)) * idlePulse;
+            target = smoothstep(revealRadius, revealRadius * 0.18, d);
+          } else if (auto) {
+            const d = Math.hypot(cx - autoX, cy - autoY);
+            target = smoothstep(revealRadius * 1.15, revealRadius * 0.2, d) * autoPulse;
+          }
+          if (intro > 0) {
+            const band = 1 - Math.abs(cx - sweepX) / (revealRadius * 1.4);
+            target = Math.max(target, clamp(band) * intro);
           }
           reveal[i] = Math.max(target, reveal[i] * Math.pow(linger, dt * 60));
-
-          const burn = reveal[i];
-          if (burn > 0.08) {
-            ctx.globalAlpha = sample.alpha * Math.min(1, burn * 1.15);
-            ctx.fillStyle = `rgb(${sample.r} ${sample.g} ${sample.b})`;
-            ctx.fillRect(x * cell, y * cell, cell + 0.4, cell + 0.4);
-          }
-          if (burn < 0.92) {
-            const threshold = (BAYER[y & 7][x & 7] + 0.5) / 64;
-            if (sample.lum > threshold * 0.92) {
-              ctx.globalAlpha = sample.alpha * (1 - burn) * 0.94;
-              ctx.fillStyle = INK;
-              const dot = Math.max(1.15, cell * 0.42);
-              ctx.fillRect(cx - dot / 2, cy - dot / 2, dot, dot);
-            }
-          }
         }
       }
-      ctx.globalAlpha = 1;
+
+      ctx.save();
+      for (let y = 0; y < rows; y++) {
+        for (let x = 0; x < cols; x++) {
+          const i = y * cols + x;
+          const alpha = feather[i] ?? 0;
+          if (alpha < 0.03) continue;
+          const burn = reveal[i];
+          if (burn >= 0.9) continue;
+          const threshold = (BAYER[y & 7][x & 7] + 0.5) / 64;
+          const value = lum[i];
+          if (value < threshold * 0.78) continue;
+          const cx = x * cell + cell / 2;
+          const cy = y * cell + cell / 2;
+          ctx.globalAlpha = alpha * (1 - burn) * 0.96;
+          ctx.fillStyle = value > 0.62 ? INK : MID;
+          const dot = Math.max(1.05, cell * (0.28 + value * 0.28));
+          ctx.fillRect(cx - dot / 2, cy - dot / 2, dot, dot);
+        }
+      }
+      ctx.restore();
+
+      ctx.save();
+      for (let y = 0; y < rows; y++) {
+        for (let x = 0; x < cols; x++) {
+          const burn = reveal[y * cols + x];
+          if (burn < 0.06) continue;
+          ctx.globalAlpha = burn;
+          ctx.drawImage(
+            colorCanvas,
+            x * cell,
+            y * cell,
+            cell + 0.5,
+            cell + 0.5,
+            x * cell,
+            y * cell,
+            cell + 0.5,
+            cell + 0.5,
+          );
+        }
+      }
+      ctx.restore();
+
+      drawSpark(now, nearGap);
 
       if (!reduced) raf = requestAnimationFrame(draw);
     };
@@ -216,6 +285,7 @@ export function DitherVeil({
       canvas.addEventListener("pointerdown", onPointer);
       canvas.addEventListener("pointerleave", onLeave);
       last = performance.now();
+      born = 0;
       draw(performance.now());
     };
     image.onerror = () => {
@@ -231,7 +301,7 @@ export function DitherVeil({
       canvas.removeEventListener("pointerdown", onPointer);
       canvas.removeEventListener("pointerleave", onLeave);
     };
-  }, [source, cell, revealRadius, linger]);
+  }, [source, cell, revealRadius, linger, spark]);
 
   if (!source) return null;
 
