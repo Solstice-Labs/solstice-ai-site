@@ -18,6 +18,9 @@ export const SITE = "https://solsticeai.ml";
 export const X_URL = "https://x.com/TheSolsticeAI";
 export const DISCORD = "https://discord.gg/rhE9zdKyE4";
 
+/** Drop in the verified museum photograph path when it arrives. Leave empty until then. */
+export const HELIOS_VEIL_SRC = "";
+
 export const TIERS = extracted.TIERS as Tier[];
 export const MODELS = extracted.MODELS as CatalogModel[];
 export const BENCH = extracted.BENCH as BenchRow[];

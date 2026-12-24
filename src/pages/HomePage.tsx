@@ -1,9 +1,11 @@
 import { Link } from "react-router-dom";
 import { CelestialSun } from "../components/CelestialSun";
 import { CountUp } from "../components/CountUp";
+import { DitherVeil } from "../components/DitherVeil";
+import { Magnetic } from "../components/Magnetic";
 import { Reveal } from "../components/Reveal";
 import { Spotlight } from "../components/Spotlight";
-import { BENCH, FLAGSHIPS, HF } from "../data/content";
+import { BENCH, FLAGSHIPS, HELIOS_VEIL_SRC, HF } from "../data/content";
 import { fmtK } from "../lib/format";
 import { findLive, useLeaderboard } from "../lib/useLeaderboard";
 
@@ -15,7 +17,7 @@ export function HomePage() {
       <section className="hero">
         <CelestialSun />
         <div className="hero-glow" />
-        <div className="wrap">
+        <div className={`wrap hero-grid ${HELIOS_VEIL_SRC ? "has-veil" : ""}`}>
           <Reveal>
             <h1>
               Ad Astra,
@@ -28,14 +30,58 @@ export function HomePage() {
               runtime, and recipes.
             </p>
             <div className="row">
-              <Link className="btn btn-primary" to="/models">
-                Browse models
-              </Link>
-              <Link className="btn btn-ghost" to="/anvil">
-                Open Anvil
-              </Link>
+              <Magnetic>
+                <Link className="btn btn-primary" to="/models">
+                  Browse models
+                </Link>
+              </Magnetic>
+              <Magnetic>
+                <Link className="btn btn-ghost" to="/anvil">
+                  Open Anvil
+                </Link>
+              </Magnetic>
             </div>
           </Reveal>
+          {HELIOS_VEIL_SRC ? (
+            <DitherVeil
+              imageSrc={HELIOS_VEIL_SRC}
+              alt="Classical sculpture revealed through a titanium dither veil"
+              className="hero-veil"
+            />
+          ) : null}
+        </div>
+      </section>
+
+      <section className="section interlude">
+        <div className="wrap">
+          <Reveal>
+            <p className="classical epigraph">Solstitium</p>
+            <h2>The light turns back.</h2>
+            <p className="lede" style={{ marginTop: 18 }}>
+              The hour the dark begins to yield.
+            </p>
+          </Reveal>
+          <div className="epigraph-grid">
+            <Reveal>
+              <p className="classical">Ignis</p>
+              <p>Fire carried down. What remains is the ratio.</p>
+            </Reveal>
+            <Reveal delay={0.06}>
+              <p className="classical">Ratio</p>
+              <p>Measure first. Then let the mind ascend.</p>
+            </Reveal>
+            <Reveal delay={0.12}>
+              <p className="classical">Ad astra</p>
+              <p>Through the hard road, the stars.</p>
+            </Reveal>
+          </div>
+          {HELIOS_VEIL_SRC ? (
+            <DitherVeil
+              imageSrc={HELIOS_VEIL_SRC}
+              alt="Museum sculpture under a dither veil"
+              className="interlude-veil"
+            />
+          ) : null}
         </div>
       </section>
 
