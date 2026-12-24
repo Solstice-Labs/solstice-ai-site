@@ -4,5 +4,3 @@ dist
 *.local
 screenshots
 .vite
-.wrangler
-.dev.vars*

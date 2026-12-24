@@ -15,9 +15,7 @@ npm run dev
 npm run build
 ```
 
-The production bundle is written to `dist/`. Serve that folder as a static site.
-
-Cloudflare Workers Builds deploys `dist/` through `wrangler.jsonc`. Wrangler runs `npm run build` before `wrangler deploy` or `wrangler versions upload`.
+The production bundle is written to `dist/`. Serve that folder as a static site on the VPS with Caddy or nginx. Hash routing is used, so the server does not need SPA rewrite rules.
 
 ## Contrast
 
