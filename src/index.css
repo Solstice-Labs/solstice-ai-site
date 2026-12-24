@@ -41,10 +41,12 @@ body,
 html {
   background: var(--canvas);
   scroll-padding-top: calc(var(--nav-h) + 12px);
+  overflow-x: clip;
 }
 
 body {
   margin: 0;
+  overflow-x: clip;
   background: var(--canvas);
   color: var(--ink);
   font-family: var(--sans);
@@ -234,10 +236,7 @@ main {
 .section {
   padding: 112px 0;
   position: relative;
-}
-
-.section + .section {
-  border-top: 1px solid var(--line-soft);
+  background: transparent;
 }
 
 .hero {
@@ -246,7 +245,8 @@ main {
   align-items: center;
   padding: 56px 0 72px;
   position: relative;
-  overflow: hidden;
+  overflow: visible;
+  background: transparent;
 }
 
 .hero-glow {
@@ -390,6 +390,8 @@ main {
   min-height: 78vh;
   display: grid;
   align-items: center;
+  background: transparent;
+  border: 0;
 }
 
 .eclipse-stage .wrap {
@@ -1383,12 +1385,12 @@ input[type="range"] {
     max-width: none;
   }
   .celestial-hero {
-    right: -28%;
-    top: 18%;
-    width: 118vw;
-    height: 118vw;
+    right: -36%;
+    top: 42%;
+    width: 92vw;
+    height: 92vw;
     transform: none;
-    opacity: 0.72;
+    opacity: 0.55;
   }
   .celestial-eclipse {
     right: -28%;
