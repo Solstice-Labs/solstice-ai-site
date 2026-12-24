@@ -137,9 +137,7 @@ button {
   height: var(--nav-h);
   display: flex;
   align-items: center;
-  background: rgba(26, 25, 22, 0.94);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
+  background: #1a1916;
   border-bottom: 1px solid rgba(245, 244, 240, 0.16);
 }
 
@@ -277,6 +275,7 @@ main {
 
 .hero h1 {
   max-width: 10ch;
+  font-size: clamp(48px, 7.2vw, 92px);
 }
 
 .hero-line {
@@ -378,12 +377,13 @@ main {
 }
 
 .celestial-eclipse {
-  left: 50%;
-  top: 46%;
-  width: min(78vw, 720px);
-  height: min(78vw, 720px);
-  transform: translate(-50%, -50%);
-  opacity: 0.9;
+  right: -6%;
+  left: auto;
+  top: 50%;
+  width: min(62vw, 640px);
+  height: min(62vw, 640px);
+  transform: translateY(-50%);
+  opacity: 0.78;
 }
 
 .eclipse-stage {
@@ -473,6 +473,19 @@ main {
 .light-band .wrap {
   position: relative;
   z-index: 1;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.hero-grid,
+.hero-veil-stage,
+.dither-veil {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.dither-veil canvas {
+  max-width: 100%;
 }
 
 .light-band {
@@ -1153,6 +1166,38 @@ input[type="range"] {
   font-size: 14px;
 }
 
+.jigsaw-finale {
+  position: relative;
+  height: 300vh;
+  background: #1a1916;
+}
+
+.jigsaw-sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: visible;
+}
+
+.jigsaw-canvas {
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+.jigsaw-caption {
+  position: absolute;
+  left: 50%;
+  bottom: 36px;
+  transform: translateX(-50%);
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(22px, 2.4vw, 32px);
+  letter-spacing: -0.03em;
+  color: var(--t200);
+  pointer-events: none;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -1207,9 +1252,10 @@ input[type="range"] {
   .epigraph-grid {
     grid-template-columns: 1fr;
   }
-  .hero-veil,
-  .interlude-veil {
-    height: min(62vh, 520px);
+  .hero-veil {
+    width: 100%;
+    height: auto;
+    min-height: 0;
   }
   .section,
   .light-band {
@@ -1241,9 +1287,10 @@ input[type="range"] {
     max-width: none;
   }
   .celestial-eclipse {
-    width: 128vw;
-    height: 128vw;
-    opacity: 0.55;
+    right: -28%;
+    width: 118vw;
+    height: 118vw;
+    opacity: 0.42;
   }
   .hero-copy {
     max-width: none;

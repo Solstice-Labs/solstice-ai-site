@@ -177,10 +177,12 @@ export function DitherVeil({
       const sweepX = frame.dx + frame.dw * (0.18 + 0.64 * clamp(age / 1800));
       const gapX = frame.dx + frame.dw * 0.5;
       const gapY = frame.dy + frame.dh * 0.39;
-      const auto = !reduced && (coarse || !pointer.inside);
+      const auto = !reduced && (coarse || (!pointer.inside && age > 2400));
       const autoX = gapX + Math.sin(now / 2100) * frame.dw * 0.16;
       const autoY = gapY + Math.cos(now / 2600) * frame.dh * 0.08;
-      const autoPulse = 0.28 + 0.18 * (0.5 + 0.5 * Math.sin(now / 1500));
+      const autoPulse = coarse
+        ? 0.34 + 0.2 * (0.5 + 0.5 * Math.sin(now / 1500))
+        : 0.12 + 0.08 * (0.5 + 0.5 * Math.sin(now / 1500));
 
       let nearGap = 0;
       if (pointer.inside) {

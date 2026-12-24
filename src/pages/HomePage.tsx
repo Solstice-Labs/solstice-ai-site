@@ -1,11 +1,11 @@
 import { Link } from "react-router-dom";
 import { CelestialSun } from "../components/CelestialSun";
 import { CountUp } from "../components/CountUp";
-import { DitherVeil } from "../components/DitherVeil";
+import { CreationJigsawFinale } from "../components/CreationJigsawFinale";
 import { Magnetic } from "../components/Magnetic";
 import { Reveal } from "../components/Reveal";
 import { Spotlight } from "../components/Spotlight";
-import { BENCH, CREATION_HANDS_SRC, FLAGSHIPS, HF } from "../data/content";
+import { BENCH, FLAGSHIPS, HF } from "../data/content";
 import { fmtK } from "../lib/format";
 import { findLive, useLeaderboard } from "../lib/useLeaderboard";
 
@@ -16,7 +16,7 @@ export function HomePage() {
     <>
       <section className="hero">
         <div className="hero-glow" />
-        <div className="wrap hero-grid has-veil">
+        <div className="wrap">
           <div className="hero-copy">
             <Reveal>
               <h1>
@@ -31,28 +31,21 @@ export function HomePage() {
                 runtime, and recipes.
               </p>
             </Reveal>
+            <Reveal delay={0.2}>
+              <div className="row">
+                <Magnetic>
+                  <Link className="btn btn-primary" to="/models">
+                    Browse models
+                  </Link>
+                </Magnetic>
+                <Magnetic>
+                  <Link className="btn btn-ghost" to="/anvil">
+                    Open Anvil
+                  </Link>
+                </Magnetic>
+              </div>
+            </Reveal>
           </div>
-          <Reveal delay={0.18} className="hero-veil-stage">
-            <DitherVeil
-              imageSrc={CREATION_HANDS_SRC}
-              alt="Michelangelo, The Creation of Adam, the reaching hands"
-              className="hero-veil"
-            />
-          </Reveal>
-          <Reveal delay={0.24}>
-            <div className="row">
-              <Magnetic>
-                <Link className="btn btn-primary" to="/models">
-                  Browse models
-                </Link>
-              </Magnetic>
-              <Magnetic>
-                <Link className="btn btn-ghost" to="/anvil">
-                  Open Anvil
-                </Link>
-              </Magnetic>
-            </div>
-          </Reveal>
         </div>
       </section>
 
@@ -484,6 +477,8 @@ export function HomePage() {
           </Reveal>
         </div>
       </section>
+
+      <CreationJigsawFinale />
     </>
   );
 }

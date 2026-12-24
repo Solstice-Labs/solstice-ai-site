@@ -18,8 +18,6 @@ export const SITE = "https://solsticeai.ml";
 export const X_URL = "https://x.com/TheSolsticeAI";
 export const DISCORD = "https://discord.gg/rhE9zdKyE4";
 
-export const CREATION_HANDS_SRC = `${import.meta.env.BASE_URL}images/creation-of-adam-hands.jpg`;
-
 export const TIERS = extracted.TIERS as Tier[];
 export const MODELS = extracted.MODELS as CatalogModel[];
 export const BENCH = extracted.BENCH as BenchRow[];
