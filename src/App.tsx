@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
 import Lenis from "lenis";
 import { Footer } from "./components/Footer";
@@ -16,17 +16,11 @@ import { SystemsPage } from "./pages/SystemsPage";
 
 export default function App() {
   const location = useLocation();
-  const [progress, setProgress] = useState(0);
 
   useEffect(() => {
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduced) return;
     const lenis = new Lenis({ autoRaf: true, lerp: 0.09 });
-    const onScroll = () => {
-      const max = document.documentElement.scrollHeight - window.innerHeight;
-      setProgress(max > 0 ? window.scrollY / max : 0);
-    };
-    lenis.on("scroll", onScroll);
     return () => {
       lenis.destroy();
     };
@@ -41,7 +35,6 @@ export default function App() {
       <div className="wash" aria-hidden="true" />
       <div className="vignette" aria-hidden="true" />
       <div className="grain" aria-hidden="true" />
-      <div className="progress" style={{ transform: `scaleX(${progress})` }} aria-hidden="true" />
       <Header />
       <main>
         <Routes>

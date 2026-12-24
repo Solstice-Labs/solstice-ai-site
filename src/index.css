@@ -118,18 +118,6 @@ button {
     radial-gradient(1040px 580px at 48% 112%, rgba(207, 203, 193, 0.08), transparent 62%);
 }
 
-.progress {
-  position: fixed;
-  top: 0;
-  left: 0;
-  height: 1px;
-  width: 100%;
-  transform-origin: 0 50%;
-  background: var(--t50);
-  z-index: 120;
-  pointer-events: none;
-}
-
 .site-header {
   position: sticky;
   top: 0;
