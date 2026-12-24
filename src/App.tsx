@@ -3,6 +3,7 @@ import { Route, Routes, useLocation } from "react-router-dom";
 import Lenis from "lenis";
 import { Footer } from "./components/Footer";
 import { Header } from "./components/Header";
+import { Starfield } from "./components/Starfield";
 import { AnvilPage } from "./pages/AnvilPage";
 import { DataPage } from "./pages/DataPage";
 import { FoundryPage } from "./pages/FoundryPage";
@@ -32,6 +33,7 @@ export default function App() {
 
   return (
     <>
+      <Starfield />
       <div className="wash" aria-hidden="true" />
       <div className="vignette" aria-hidden="true" />
       <div className="grain" aria-hidden="true" />
