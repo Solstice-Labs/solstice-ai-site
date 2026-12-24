@@ -1,7 +1,13 @@
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { useRef } from "react";
 
-export function CelestialSun({ variant = "hero" }: { variant?: "hero" | "band" | "eclipse" }) {
+export function CelestialSun({
+  variant = "hero",
+  still = false,
+}: {
+  variant?: "hero" | "band" | "eclipse";
+  still?: boolean;
+}) {
   const reduced = useReducedMotion();
   const ref = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
@@ -20,12 +26,13 @@ export function CelestialSun({ variant = "hero" }: { variant?: "hero" | "band" |
   );
   const opacity = useTransform(scrollYProgress, [0, 0.35, 0.7, 1], [0.35, 1, 0.92, 0.42]);
   const totality = useTransform(scrollYProgress, [0.15, 0.48, 0.78], [0.2, 1, 0.55]);
+  const motionOff = reduced || still;
 
   const rays = Array.from({ length: 18 }, (_, i) => i * 20);
 
   return (
     <div ref={ref} className={`celestial celestial-${variant}`} aria-hidden="true">
-      <motion.div className="celestial-stage" style={reduced ? undefined : { y, scale, opacity }}>
+      <motion.div className="celestial-stage" style={motionOff ? undefined : { y, scale, opacity }}>
         <div className="celestial-corona celestial-corona-outer" />
         <div className="celestial-corona celestial-corona-mid" />
         <div className="celestial-corona celestial-corona-core" />
@@ -37,7 +44,7 @@ export function CelestialSun({ variant = "hero" }: { variant?: "hero" | "band" |
           <ellipse cx="320" cy="320" rx="248" ry="92" transform="rotate(28 320 320)" />
         </svg>
         <div className="celestial-disc" />
-        <motion.div className="celestial-totality" style={reduced ? undefined : { opacity: totality }} />
+        <motion.div className="celestial-totality" style={motionOff ? undefined : { opacity: totality }} />
         <div className="celestial-rim" />
         <svg className="celestial-rays" viewBox="0 0 640 640">
           {rays.map((deg) => (
