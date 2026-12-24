@@ -1177,13 +1177,70 @@ input[type="range"] {
   position: sticky;
   top: 0;
   height: 100vh;
-  overflow: visible;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
 }
 
-.jigsaw-canvas {
+.jigsaw-halves,
+.jigsaw-veil {
+  position: absolute;
+  inset: 8vh 4vw 12vh;
+  display: grid;
+  place-items: center;
+}
+
+.jigsaw-halves {
+  grid-template-columns: 1fr 1fr;
+  pointer-events: none;
+}
+
+.jigsaw-half {
+  position: relative;
+  width: 100%;
+  height: min(62vh, 42vw);
+  overflow: hidden;
+}
+
+.jigsaw-half img {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 200%;
+  max-width: none;
+  object-fit: cover;
+}
+
+.jigsaw-half-left img {
+  left: 0;
+}
+
+.jigsaw-half-right img {
+  right: 0;
+}
+
+.jigsaw-half-left {
+  mask-image: linear-gradient(90deg, transparent 0%, #000 14%, #000 86%, transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 14%, #000 86%, transparent 100%);
+}
+
+.jigsaw-half-right {
+  mask-image: linear-gradient(90deg, transparent 0%, #000 14%, #000 86%, transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 14%, #000 86%, transparent 100%);
+}
+
+.jigsaw-veil {
+  width: min(92vw, 1180px);
+  height: auto;
+  aspect-ratio: 2.2 / 1;
+  inset: auto;
+  mask-image: radial-gradient(ellipse at 50% 48%, #000 58%, transparent 86%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 48%, #000 58%, transparent 86%);
+}
+
+.jigsaw-veil .dither-veil {
   width: 100%;
   height: 100%;
-  touch-action: none;
 }
 
 .jigsaw-caption {
