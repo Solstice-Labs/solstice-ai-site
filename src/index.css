@@ -162,16 +162,16 @@ button {
   color: var(--ink);
 }
 
-.brand-crescent {
-  width: 22px;
-  height: 22px;
+.brand-mark {
+  width: 28px;
+  height: 28px;
   flex-shrink: 0;
-  filter: drop-shadow(0 0 10px rgba(245, 244, 240, 0.22));
+  object-fit: contain;
 }
 
-.footer .brand-crescent {
-  width: 24px;
-  height: 24px;
+.footer .brand-mark {
+  width: 30px;
+  height: 30px;
 }
 
 .nav-links {
@@ -1192,9 +1192,9 @@ input[type="range"] {
     gap: 12px;
     font-size: 28px;
   }
-  .menu-brand .brand-crescent {
-    width: 28px;
-    height: 28px;
+  .menu-brand .brand-mark {
+    width: 32px;
+    height: 32px;
   }
   .split,
   .split.even,
