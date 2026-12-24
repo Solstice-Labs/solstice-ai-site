@@ -15,7 +15,6 @@ export function HomePage() {
         <div className="hero-glow" />
         <div className="wrap">
           <Reveal>
-            <p className="kicker-plain">Open frontier infrastructure</p>
             <h1>Efficient intelligence.</h1>
             <p className="hero-sub">Built for the real world.</p>
             <p className="lede" style={{ marginTop: 22 }}>
@@ -81,7 +80,7 @@ export function HomePage() {
             </p>
           </Reveal>
           <div className="panel-grid" style={{ marginTop: 48 }}>
-            <Reveal>
+            <Reveal className="layer-card">
               <Spotlight>
                 <p className="muted">Corpora</p>
                 <h3>Audited data</h3>
@@ -89,12 +88,12 @@ export function HomePage() {
                   Project Solace: 60 hand-audited sources across seven frontier families, merged
                   through a universal schema processor, exact-deduplicated by SHA-256, then re-hashed.
                 </p>
-                <Link to="/data" className="btn btn-ghost" style={{ marginTop: 22 }}>
+                <Link to="/data" className="btn btn-ghost">
                   Open the corpora
                 </Link>
               </Spotlight>
             </Reveal>
-            <Reveal delay={0.06}>
+            <Reveal className="layer-card" delay={0.06}>
               <Spotlight>
                 <p className="muted">Weights</p>
                 <h3>Precision ladders</h3>
@@ -102,12 +101,12 @@ export function HomePage() {
                   NVFP4, MXFP4, AWQ W4A16, Apple MLX oQ4e, oQ6e, oQ8e and GGUF rungs with baked-in MTP
                   speculative heads. Each checkpoint carries its calibration lineage.
                 </p>
-                <Link to="/research" className="btn btn-ghost" style={{ marginTop: 22 }}>
+                <Link to="/research" className="btn btn-ghost">
                   See the ladders
                 </Link>
               </Spotlight>
             </Reveal>
-            <Reveal delay={0.12}>
+            <Reveal className="layer-card" delay={0.12}>
               <Spotlight>
                 <p className="muted">Runtime</p>
                 <h3>Anvil</h3>
@@ -116,7 +115,7 @@ export function HomePage() {
                   inference. A million tokens of KV cache collapses from 88.4 GB of FP16 into roughly
                   fourteen.
                 </p>
-                <Link to="/anvil" className="btn btn-ghost" style={{ marginTop: 22 }}>
+                <Link to="/anvil" className="btn btn-ghost">
                   Open the playground
                 </Link>
               </Spotlight>
