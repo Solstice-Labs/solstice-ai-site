@@ -272,7 +272,7 @@ main {
   color: var(--t200);
   margin: 18px 0 0;
   letter-spacing: -0.03em;
-  max-width: 22ch;
+  max-width: 28ch;
 }
 
 .hero h1 {
