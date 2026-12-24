@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { CrescentLogo } from "./CrescentLogo";
 import { DISCORD, GITHUB, HF, NAV, SITE, X_URL } from "../data/content";
 
 export function Footer() {
@@ -7,7 +8,7 @@ export function Footer() {
       <div className="wrap footer-grid">
         <div>
           <Link to="/" className="brand">
-            <span className="brand-mark" aria-hidden="true" />
+            <CrescentLogo size={24} className="brand-crescent" />
             SolsticeAI
           </Link>
           <p style={{ marginTop: 16 }}>

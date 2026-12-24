@@ -161,12 +161,16 @@ button {
   color: var(--ink);
 }
 
-.brand-mark {
-  width: 18px;
-  height: 18px;
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, var(--t50), var(--t300) 55%, var(--t600));
-  box-shadow: 0 0 0 1px var(--line-soft), 0 0 18px rgba(245, 244, 240, 0.18);
+.brand-crescent {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 0 10px rgba(245, 244, 240, 0.22));
+}
+
+.footer .brand-crescent {
+  width: 24px;
+  height: 24px;
 }
 
 .nav-links {
@@ -886,6 +890,16 @@ input[type="range"] {
     padding: 12px 0;
     border-bottom: 1px solid var(--line-soft);
     color: var(--ink);
+  }
+  .menu-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 28px;
+  }
+  .menu-brand .brand-crescent {
+    width: 28px;
+    height: 28px;
   }
   .split,
   .split.even,

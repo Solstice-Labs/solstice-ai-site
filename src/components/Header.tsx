@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
+import { CrescentLogo } from "./CrescentLogo";
 import { HF, NAV } from "../data/content";
 
 export function Header() {
@@ -9,7 +10,7 @@ export function Header() {
       <header className="site-header">
         <div className="nav">
           <NavLink to="/" className="brand" onClick={() => setOpen(false)}>
-            <span className="brand-mark" aria-hidden="true" />
+            <CrescentLogo className="brand-crescent" />
             SolsticeAI
           </NavLink>
           <nav className="nav-links" aria-label="Primary">
@@ -33,6 +34,10 @@ export function Header() {
         </div>
       </header>
       <div className={`menu ${open ? "open" : ""}`}>
+        <NavLink to="/" className="menu-brand" onClick={() => setOpen(false)}>
+          <CrescentLogo size={28} className="brand-crescent" />
+          SolsticeAI
+        </NavLink>
         <NavLink to="/" onClick={() => setOpen(false)}>
           Home
         </NavLink>
